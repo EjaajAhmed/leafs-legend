@@ -5,6 +5,7 @@ import {
   buildPool,
   decadeList,
   HARDCORE_SECONDS,
+  LEAF_APPEARANCE_RATE,
   type DecadeFilter,
   type Mode,
   type Player,
@@ -78,10 +79,20 @@ export function useGame() {
       setCurrent(null);
       return;
     }
-    let avail = from.filter((p) => !recent.current.has(p.id));
+    // Bias toward Leafs so they aren't buried by the non-Leaf majority.
+    const leafs = from.filter((p) => p.everLeaf);
+    const others = from.filter((p) => !p.everLeaf);
+    const wantLeaf = Math.random() < LEAF_APPEARANCE_RATE;
+    let group: Player[];
+    if (wantLeaf && leafs.length > 0) group = leafs;
+    else if (!wantLeaf && others.length > 0) group = others;
+    else group = leafs.length > 0 ? leafs : others;
+
+    // Avoid repeats within the chosen group; recycle it once exhausted.
+    let avail = group.filter((p) => !recent.current.has(p.id));
     if (avail.length === 0) {
-      recent.current.clear();
-      avail = from;
+      group.forEach((p) => recent.current.delete(p.id));
+      avail = group;
     }
     const chosen = avail[Math.floor(Math.random() * avail.length)];
     recent.current.add(chosen.id);

@@ -22,6 +22,12 @@ export const HARDCORE_LEAF_MAX_GP = 82; // < ~1 full season as a Leaf
 export const HARDCORE_MIN_TEAMS = 3; // non-Leafs need > 3 teams
 export const HARDCORE_SECONDS = 10;
 
+// Leafs are a minority of the pool (~20% in hardcore, ~16% casual), so uniform
+// random selection makes non-Leafs dominate (long "No" streaks). Bias selection
+// so a Leaf comes up this often. Deliberately not 0.5 — that would make "No" a
+// safe coin-flip default; below 0.5 you still can't cheese it by always guessing.
+export const LEAF_APPEARANCE_RATE = 0.4;
+
 /**
  * Hardcore strips the gimmes on both sides:
  *  - Leaf (YES) players: only the forgettable ones (leafGP < 82).

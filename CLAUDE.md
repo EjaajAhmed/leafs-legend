@@ -83,6 +83,12 @@ client filters the pool with no rebuild.
 
 Thresholds (82 games, 3 teams) are client-side knobs; tune without rebuilding.
 
+**Answer balance:** Leafs are a minority of the pool (~20% hardcore, ~16%
+casual), so uniform random selection buries them under non-Leafs. The picker
+biases toward Leafs to a target rate (`LEAF_APPEARANCE_RATE`, default 0.4) in
+both modes — more balanced, but intentionally below 0.5 so "No" can't be a
+coin-flip default.
+
 ## Structure
 ```
 /etl                        Python — builds players.json from the two sources

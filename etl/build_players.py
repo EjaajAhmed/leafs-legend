@@ -41,6 +41,7 @@ CUTOVER_LAST_DB_YEAR = 2010      # 2010 == 2010-11; >= 2011 comes from the NHL A
 FIRST_MODERN_SEASON = 20112012
 LEAF_TMID = "TOR"
 POOL_MIN_GP = 100                # "recognizable" filter
+MIN_EXPECTED_PLAYERS = 4000      # sanity floor for the automated pipeline
 SYNTH_ID_BASE = 700_000_000      # ids for Databank-only players
 
 # iconic = HOF or clearly elite production (keeps obvious legends out of hardcore)
@@ -365,8 +366,7 @@ def build():
     with open(OUT_PATH, "w") as f:
         json.dump(entries, f, ensure_ascii=False, indent=1)
 
-    report(entries, ambiguous, missed_modern)
-    return entries
+    return report(entries, ambiguous, missed_modern)
 
 
 # --------------------------------------------------------------------------- #
@@ -413,6 +413,13 @@ def report(entries, ambiguous, missed_modern):
     for e in hc_no[:5]:
         print(f"    {e['name']} (teams={e['teamCount']}, careerGP={e['careerGP']})")
 
+    # Guard the automated pipeline: a partial NHL fetch collapses the count.
+    if len(entries) < MIN_EXPECTED_PLAYERS:
+        print(f"\n*** TOO FEW PLAYERS ({len(entries)} < {MIN_EXPECTED_PLAYERS}) "
+              "— likely a bad data pull; refusing.")
+        ok = False
+    return ok
+
 
 if __name__ == "__main__":
-    build()
+    raise SystemExit(0 if build() else 1)

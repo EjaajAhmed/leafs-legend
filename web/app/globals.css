@@ -134,6 +134,23 @@ body {
   background: #fff;
 }
 
+/* How-to-play collapsible */
+details > summary {
+  list-style: none;
+  cursor: pointer;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+.howto-mark {
+  display: inline-block;
+  font-weight: 700;
+  transition: transform 0.15s ease;
+}
+details[open] .howto-mark {
+  transform: rotate(45deg);
+}
+
 /* Small pill controls */
 .pill {
   border: 2px solid rgba(11, 35, 80, 0.35);

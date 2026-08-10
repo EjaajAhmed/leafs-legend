@@ -78,6 +78,8 @@ export default function Page() {
         <div className="hem" />
       </section>
 
+      {g.status !== "playing" && <HowToPlay />}
+
       <Footer />
     </main>
   );
@@ -326,6 +328,42 @@ function GameOver({
         · {mode} · {era}
       </p>
     </div>
+  );
+}
+
+/* ------------------------------------------------------------ how to play */
+function HowToPlay() {
+  return (
+    <details className="card mt-4 overflow-hidden">
+      <summary className="flex items-center justify-between px-5 py-3">
+        <span className="block text-sm text-navy">How to play</span>
+        <span className="howto-mark text-lg text-navy-700">+</span>
+      </summary>
+      <div className="laces mx-5 mb-5 space-y-2 pt-3 text-sm text-navy-700">
+        <p>
+          You&apos;re shown an NHL player. Guess whether they{" "}
+          <strong>ever</strong> played a game for the Toronto Maple Leafs.
+        </p>
+        <ul className="list-disc space-y-1 pl-5">
+          <li>A right answer extends your streak; one miss ends the run.</li>
+          <li>
+            <strong>Casual</strong> — any recognizable player, no clock.
+          </li>
+          <li>
+            <strong>Hardcore</strong> — only tricky ones (obscure Leafs &amp;
+            well-travelled non-Leafs) on a {HARDCORE_SECONDS}-second clock.
+          </li>
+          <li>
+            Pick an era to narrow the pool. Best streak is saved per mode &amp;
+            era.
+          </li>
+          <li>
+            Keyboard: <strong>Y</strong> / → for yes, <strong>N</strong> / ← for
+            no.
+          </li>
+        </ul>
+      </div>
+    </details>
   );
 }
 

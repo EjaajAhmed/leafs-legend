@@ -40,6 +40,12 @@ python3 etl/probe_databank.py       # Databank: coverage, TOR mapping, samples
 python3 etl/reconcile.py            # compare both sources across the ~2011 cutover
 ```
 
+### Monthly auto-update
+`.github/workflows/update-data.yml` re-runs the ETL on the 1st of each month
+(and on manual dispatch), commits `players.json` if it changed, and pushes —
+which triggers a Vercel redeploy. The build exits non-zero on failed spot-checks
+or a collapsed player count, so a bad data pull never gets committed.
+
 ## Commands
 - ETL build: _TBD_
 - Web dev: `cd web && npm run dev` _(after web is scaffolded)_

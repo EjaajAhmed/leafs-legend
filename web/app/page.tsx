@@ -6,10 +6,16 @@ import {
   HARDCORE_SECONDS,
   positionName,
   revealLine,
-  type DecadeFilter,
   type Mode,
   type Player,
 } from "./lib/players";
+
+// Compact era name for scoreboard / summary labels.
+function eraShort(eraId: string, eraLabel: string): string {
+  if (eraId === "all") return "all eras";
+  if (eraId === "cups") return "Cups Era";
+  return eraLabel;
+}
 
 export default function Page() {
   const g = useGame();
@@ -29,7 +35,12 @@ export default function Page() {
   return (
     <main className="mx-auto flex min-h-screen max-w-2xl flex-col px-4 pb-10">
       <Header />
-      <Scoreboard streak={g.streak} best={g.best[g.mode]} mode={g.mode} />
+      <Scoreboard
+        streak={g.streak}
+        best={g.bestForCurrent}
+        mode={g.mode}
+        era={eraShort(g.eraId, g.era.label)}
+      />
 
       <section className="card mt-5 overflow-hidden">
         <div className="hem" />
@@ -45,7 +56,11 @@ export default function Page() {
           {(g.status === "ready" || g.status === "over") && (
             <>
               {g.status === "over" && g.result && (
-                <GameOver result={g.result} mode={g.mode} />
+                <GameOver
+                  result={g.result}
+                  mode={g.mode}
+                  era={eraShort(g.eraId, g.era.label)}
+                />
               )}
               <StartPanel g={g} />
             </>
@@ -90,15 +105,17 @@ function Scoreboard({
   streak,
   best,
   mode,
+  era,
 }: {
   streak: number;
   best: number;
   mode: Mode;
+  era: string;
 }) {
   return (
     <div className="mt-6 grid grid-cols-2 gap-3">
       <Tile label="Streak" value={streak} />
-      <Tile label={`Best · ${mode}`} value={best} />
+      <Tile label={`Best · ${mode} · ${era}`} value={best} />
     </div>
   );
 }
@@ -140,9 +157,14 @@ function StartPanel({ g }: { g: ReturnType<typeof useGame> }) {
 
         <Control label="Era">
           <div className="flex flex-wrap gap-2">
-            <DecadePill g={g} value="all" label="All eras" />
-            {g.decades.map((d) => (
-              <DecadePill key={d} g={g} value={d} label={d} />
+            {g.eras.map((era) => (
+              <button
+                key={era.id}
+                onClick={() => g.chooseEra(era.id)}
+                className={`pill ${g.eraId === era.id ? "pill-active" : ""}`}
+              >
+                {era.label}
+              </button>
             ))}
           </div>
         </Control>
@@ -169,25 +191,6 @@ function StartPanel({ g }: { g: ReturnType<typeof useGame> }) {
         </p>
       )}
     </div>
-  );
-}
-
-function DecadePill({
-  g,
-  value,
-  label,
-}: {
-  g: ReturnType<typeof useGame>;
-  value: DecadeFilter;
-  label: string;
-}) {
-  return (
-    <button
-      onClick={() => g.chooseDecade(value)}
-      className={`pill ${g.decade === value ? "pill-active" : ""}`}
-    >
-      {label}
-    </button>
   );
 }
 
@@ -292,9 +295,11 @@ function Clock({ timeLeft }: { timeLeft: number }) {
 function GameOver({
   result,
   mode,
+  era,
 }: {
   result: NonNullable<ReturnType<typeof useGame>["result"]>;
   mode: Mode;
+  era: string;
 }) {
   const { player, reason, guess, streak } = result;
   return (
@@ -318,7 +323,7 @@ function GameOver({
       <p className="mt-4 text-sm font-semibold uppercase tracking-wider text-navy-700">
         Streak this run:{" "}
         <span className="numeral text-xl font-bold text-navy">{streak}</span>{" "}
-        · {mode}
+        · {mode} · {era}
       </p>
     </div>
   );

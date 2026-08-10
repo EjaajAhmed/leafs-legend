@@ -15,7 +15,18 @@ export type Player = {
 };
 
 export type Mode = "casual" | "hardcore";
-export type DecadeFilter = string | "all";
+
+// An era = a selectable pool filter. `decades: null` means "no filter" (all).
+export type Era = {
+  id: string;
+  label: string;
+  decades: string[] | null;
+};
+
+// The Leafs' last Cup was 1967, and the pre-expansion decades are sparse — so
+// collapse everything before 1970 into a single themed bucket instead of a pill
+// per decade. 1970s onward stay as individual decades.
+export const CUPS_ERA_BEFORE = 1970;
 
 // Hardcore thresholds (see CLAUDE.md → Difficulty modes). Client-side knobs.
 export const HARDCORE_LEAF_MAX_GP = 82; // < ~1 full season as a Leaf
@@ -42,10 +53,10 @@ export function isHardcoreEligible(p: Player): boolean {
 export function buildPool(
   players: Player[],
   mode: Mode,
-  decade: DecadeFilter,
+  decades: string[] | null,
 ): Player[] {
   return players.filter((p) => {
-    if (decade !== "all" && !p.decadesActive.includes(decade)) return false;
+    if (decades && !p.decadesActive.some((d) => decades.includes(d))) return false;
     if (mode === "hardcore" && !isHardcoreEligible(p)) return false;
     return true;
   });
@@ -55,6 +66,19 @@ export function decadeList(players: Player[]): string[] {
   const seen = new Set<string>();
   for (const p of players) for (const d of p.decadesActive) seen.add(d);
   return [...seen].sort((a, b) => parseInt(a, 10) - parseInt(b, 10));
+}
+
+/** Era pills: "All", one "Cups Era" bucket (pre-1970), then a pill per decade. */
+export function buildEras(players: Player[]): Era[] {
+  const decades = decadeList(players);
+  const pre = decades.filter((d) => parseInt(d, 10) < CUPS_ERA_BEFORE);
+  const modern = decades.filter((d) => parseInt(d, 10) >= CUPS_ERA_BEFORE);
+  const eras: Era[] = [{ id: "all", label: "All eras", decades: null }];
+  if (pre.length) {
+    eras.push({ id: "cups", label: "Cups Era (pre-1970)", decades: pre });
+  }
+  for (const d of modern) eras.push({ id: d, label: d, decades: [d] });
+  return eras;
 }
 
 const POSITIONS: Record<string, string> = {

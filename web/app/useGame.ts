@@ -2,11 +2,11 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
+  buildEras,
   buildPool,
-  decadeList,
   HARDCORE_SECONDS,
   LEAF_APPEARANCE_RATE,
-  type DecadeFilter,
+  type Era,
   type Mode,
   type Player,
 } from "./lib/players";
@@ -20,28 +20,34 @@ export type RunResult = {
   streak: number; // streak achieved before this run ended
 };
 
-type BestByMode = { casual: number; hardcore: number };
-
-const BEST_KEY = (m: Mode) => `leafs.best.${m}`;
+// Best streaks are tracked per (mode, era): "hardcore.1990s", "casual.all", …
+const bestKey = (mode: Mode, eraId: string) => `${mode}.${eraId}`;
+const storeKey = (k: string) => `leafs.best.${k}`;
+const PREFIX = "leafs.best.";
 
 export function useGame() {
   const [players, setPlayers] = useState<Player[]>([]);
   const [status, setStatus] = useState<Status>("loading");
   const [mode, setMode] = useState<Mode>("casual");
-  const [decade, setDecade] = useState<DecadeFilter>("all");
+  const [eraId, setEraId] = useState<string>("all"); // "all" is the default
   const [current, setCurrent] = useState<Player | null>(null);
   const [streak, setStreak] = useState(0);
-  const [best, setBest] = useState<BestByMode>({ casual: 0, hardcore: 0 });
+  const [best, setBest] = useState<Record<string, number>>({});
   const [result, setResult] = useState<RunResult | null>(null);
   const [timeLeft, setTimeLeft] = useState(HARDCORE_SECONDS);
 
   const recent = useRef<Set<number>>(new Set());
 
-  const pool = useMemo(
-    () => buildPool(players, mode, decade),
-    [players, mode, decade],
+  const eras = useMemo(() => buildEras(players), [players]);
+  const era: Era = useMemo(
+    () => eras.find((e) => e.id === eraId) ?? eras[0],
+    [eras, eraId],
   );
-  const decades = useMemo(() => decadeList(players), [players]);
+  const pool = useMemo(
+    () => buildPool(players, mode, era ? era.decades : null),
+    [players, mode, era],
+  );
+  const bestForCurrent = best[bestKey(mode, eraId)] ?? 0;
 
   // Load the static dataset once.
   useEffect(() => {
@@ -62,15 +68,21 @@ export function useGame() {
     };
   }, []);
 
-  // Restore best streaks.
+  // Restore best streaks (per mode+era; legacy per-mode keys map to ".all").
   useEffect(() => {
     try {
-      setBest({
-        casual: Number(localStorage.getItem(BEST_KEY("casual")) || 0),
-        hardcore: Number(localStorage.getItem(BEST_KEY("hardcore")) || 0),
-      });
+      const map: Record<string, number> = {};
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (!k || !k.startsWith(PREFIX)) continue;
+        const rest = k.slice(PREFIX.length);
+        const v = Number(localStorage.getItem(k) || 0);
+        const key = rest.includes(".") ? rest : `${rest}.all`;
+        map[key] = Math.max(map[key] ?? 0, v);
+      }
+      setBest(map);
     } catch {
-      /* localStorage unavailable — best stays at 0 */
+      /* localStorage unavailable — bests stay empty */
     }
   }, []);
 
@@ -118,16 +130,17 @@ export function useGame() {
       });
       setStatus("over");
       setBest((prev) => {
-        if (streak <= prev[mode]) return prev;
+        const key = bestKey(mode, eraId);
+        if (streak <= (prev[key] ?? 0)) return prev;
         try {
-          localStorage.setItem(BEST_KEY(mode), String(streak));
+          localStorage.setItem(storeKey(key), String(streak));
         } catch {
           /* ignore */
         }
-        return { ...prev, [mode]: streak };
+        return { ...prev, [key]: streak };
       });
     },
-    [mode, streak],
+    [mode, eraId, streak],
   );
 
   const timeoutRef = useRef<() => void>(() => {});
@@ -164,30 +177,25 @@ export function useGame() {
     return () => window.clearInterval(id);
   }, [status, mode, current]);
 
-  const toReady = useCallback(() => {
-    setStatus("ready");
-    setResult(null);
-    setCurrent(null);
-  }, []);
-
   const chooseMode = useCallback((m: Mode) => setMode(m), []);
-  const chooseDecade = useCallback((d: DecadeFilter) => setDecade(d), []);
+  const chooseEra = useCallback((id: string) => setEraId(id), []);
 
   return {
     status,
     mode,
-    decade,
-    decades,
+    era,
+    eraId,
+    eras,
     pool,
     current,
     streak,
     best,
+    bestForCurrent,
     result,
     timeLeft,
     start,
     answer,
-    toReady,
     chooseMode,
-    chooseDecade,
+    chooseEra,
   };
 }

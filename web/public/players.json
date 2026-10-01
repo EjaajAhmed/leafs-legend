@@ -236,7 +236,7 @@
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
-  "careerGP": 1579,
+  "careerGP": 1580,
   "teamCount": 4,
   "iconic": true
  },
@@ -651,7 +651,7 @@
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
-  "careerGP": 1420,
+  "careerGP": 1421,
   "teamCount": 1,
   "iconic": true
  },
@@ -769,7 +769,7 @@
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
-  "careerGP": 1403,
+  "careerGP": 1404,
   "teamCount": 2,
   "iconic": true
  },
@@ -932,7 +932,7 @@
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
-  "careerGP": 1369,
+  "careerGP": 1370,
   "teamCount": 3,
   "iconic": true
  },
@@ -1479,6 +1479,22 @@
   "iconic": true
  },
  {
+  "id": 8474563,
+  "name": "Drew Doughty",
+  "position": "D",
+  "decadesActive": [
+   "2000s",
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 1280,
+  "teamCount": 1,
+  "iconic": true
+ },
+ {
   "id": 700004097,
   "name": "James Patrick",
   "position": "D",
@@ -1511,22 +1527,6 @@
   "iconic": true
  },
  {
-  "id": 8474563,
-  "name": "Drew Doughty",
-  "position": "D",
-  "decadesActive": [
-   "2000s",
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 1279,
-  "teamCount": 1,
-  "iconic": true
- },
- {
   "id": 700001740,
   "name": "Martin Gelinas",
   "position": "L",
@@ -1540,6 +1540,22 @@
   "leafGP": 0,
   "careerGP": 1273,
   "teamCount": 7,
+  "iconic": true
+ },
+ {
+  "id": 8471215,
+  "name": "Evgeni Malkin",
+  "position": "C",
+  "decadesActive": [
+   "2000s",
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 1270,
+  "teamCount": 1,
   "iconic": true
  },
  {
@@ -1591,22 +1607,6 @@
   "iconic": true
  },
  {
-  "id": 8471215,
-  "name": "Evgeni Malkin",
-  "position": "C",
-  "decadesActive": [
-   "2000s",
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 1269,
-  "teamCount": 1,
-  "iconic": true
- },
- {
   "id": 8475166,
   "name": "John Tavares",
   "position": "C",
@@ -1620,8 +1620,8 @@
    "2010s",
    "2020s"
   ],
-  "leafGP": 597,
-  "careerGP": 1266,
+  "leafGP": 599,
+  "careerGP": 1268,
   "teamCount": 2,
   "iconic": true
  },
@@ -2069,7 +2069,7 @@
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
-  "careerGP": 1235,
+  "careerGP": 1236,
   "teamCount": 1,
   "iconic": true
  },
@@ -2532,8 +2532,8 @@
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
-  "careerGP": 1184,
-  "teamCount": 6,
+  "careerGP": 1185,
+  "teamCount": 7,
   "iconic": false
  },
  {
@@ -2791,7 +2791,7 @@
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
-  "careerGP": 1159,
+  "careerGP": 1160,
   "teamCount": 3,
   "iconic": false
  },
@@ -3203,6 +3203,23 @@
   "iconic": false
  },
  {
+  "id": 8475171,
+  "name": "Oliver Ekman-Larsson",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 157,
+  "careerGP": 1139,
+  "teamCount": 6,
+  "iconic": false
+ },
+ {
   "id": 8474574,
   "name": "Tyler Myers",
   "position": "D",
@@ -3232,23 +3249,6 @@
   "leafGP": 0,
   "careerGP": 1137,
   "teamCount": 7,
-  "iconic": false
- },
- {
-  "id": 8475171,
-  "name": "Oliver Ekman-Larsson",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": true,
-  "leafDecades": [
-   "2020s"
-  ],
-  "leafGP": 155,
-  "careerGP": 1137,
-  "teamCount": 6,
   "iconic": false
  },
  {
@@ -3562,7 +3562,7 @@
    "2020s"
   ],
   "leafGP": 325,
-  "careerGP": 1122,
+  "careerGP": 1123,
   "teamCount": 10,
   "iconic": false
  },
@@ -3968,6 +3968,22 @@
   "iconic": false
  },
  {
+  "id": 8475170,
+  "name": "Brayden Schenn",
+  "position": "C",
+  "decadesActive": [
+   "2000s",
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 1103,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 700003299,
   "name": "Dave Manson",
   "position": "D",
@@ -3983,22 +3999,6 @@
   "leafGP": 87,
   "careerGP": 1103,
   "teamCount": 7,
-  "iconic": false
- },
- {
-  "id": 8475170,
-  "name": "Brayden Schenn",
-  "position": "C",
-  "decadesActive": [
-   "2000s",
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 1102,
-  "teamCount": 4,
   "iconic": false
  },
  {
@@ -4750,22 +4750,6 @@
   "iconic": true
  },
  {
-  "id": 700003785,
-  "name": "Joe Mullen",
-  "position": "R",
-  "decadesActive": [
-   "1970s",
-   "1980s",
-   "1990s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 1062,
-  "teamCount": 4,
-  "iconic": true
- },
- {
   "id": 8475172,
   "name": "Nazem Kadri",
   "position": "C",
@@ -4780,9 +4764,25 @@
    "2010s"
   ],
   "leafGP": 561,
-  "careerGP": 1062,
+  "careerGP": 1063,
   "teamCount": 3,
   "iconic": false
+ },
+ {
+  "id": 700003785,
+  "name": "Joe Mullen",
+  "position": "R",
+  "decadesActive": [
+   "1970s",
+   "1980s",
+   "1990s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 1062,
+  "teamCount": 4,
+  "iconic": true
  },
  {
   "id": 700004591,
@@ -5499,6 +5499,22 @@
   "iconic": false
  },
  {
+  "id": 8475179,
+  "name": "Dmitry Kulikov",
+  "position": "D",
+  "decadesActive": [
+   "2000s",
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 1038,
+  "teamCount": 9,
+  "iconic": false
+ },
+ {
   "id": 8470642,
   "name": "Shea Weber",
   "position": "D",
@@ -5512,22 +5528,6 @@
   "leafGP": 0,
   "careerGP": 1038,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8475179,
-  "name": "Dmitry Kulikov",
-  "position": "D",
-  "decadesActive": [
-   "2000s",
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 1037,
-  "teamCount": 9,
   "iconic": false
  },
  {
@@ -6435,7 +6435,7 @@
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
-  "careerGP": 1011,
+  "careerGP": 1012,
   "teamCount": 2,
   "iconic": false
  },
@@ -6778,6 +6778,21 @@
   "iconic": false
  },
  {
+  "id": 8475754,
+  "name": "Brock Nelson",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 1002,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700001941,
   "name": "Vic Hadfield",
   "position": "L",
@@ -6806,21 +6821,6 @@
   "leafGP": 0,
   "careerGP": 1001,
   "teamCount": 6,
-  "iconic": false
- },
- {
-  "id": 8475754,
-  "name": "Brock Nelson",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 1001,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -7000,6 +7000,21 @@
   "iconic": false
  },
  {
+  "id": 8474013,
+  "name": "Ian Cole",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 991,
+  "teamCount": 10,
+  "iconic": false
+ },
+ {
   "id": 8467334,
   "name": "Manny Malhotra",
   "position": "C",
@@ -7079,9 +7094,9 @@
   "iconic": false
  },
  {
-  "id": 8474013,
-  "name": "Ian Cole",
-  "position": "D",
+  "id": 8475791,
+  "name": "Taylor Hall",
+  "position": "L",
   "decadesActive": [
    "2010s",
    "2020s"
@@ -7090,7 +7105,7 @@
   "leafDecades": [],
   "leafGP": 0,
   "careerGP": 990,
-  "teamCount": 9,
+  "teamCount": 7,
   "iconic": false
  },
  {
@@ -7121,21 +7136,6 @@
   "leafGP": 0,
   "careerGP": 989,
   "teamCount": 8,
-  "iconic": false
- },
- {
-  "id": 8475791,
-  "name": "Taylor Hall",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 989,
-  "teamCount": 7,
   "iconic": false
  },
  {
@@ -7348,6 +7348,21 @@
   "iconic": false
  },
  {
+  "id": 8475231,
+  "name": "Casey Cizikas",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 979,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 700000155,
   "name": "Don Awrey",
   "position": "D",
@@ -7378,21 +7393,6 @@
   "leafGP": 138,
   "careerGP": 979,
   "teamCount": 5,
-  "iconic": false
- },
- {
-  "id": 8475231,
-  "name": "Casey Cizikas",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 978,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -7522,6 +7522,21 @@
   "iconic": true
  },
  {
+  "id": 8477496,
+  "name": "Elias Lindholm",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 970,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 8465210,
   "name": "Pavel Kubina",
   "position": "D",
@@ -7588,21 +7603,6 @@
   "leafGP": 0,
   "careerGP": 969,
   "teamCount": 5,
-  "iconic": false
- },
- {
-  "id": 8477496,
-  "name": "Elias Lindholm",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 969,
-  "teamCount": 4,
   "iconic": false
  },
  {
@@ -7682,6 +7682,21 @@
   "iconic": false
  },
  {
+  "id": 8475218,
+  "name": "Mattias Ekholm",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 967,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700005088,
   "name": "Pete Stemkowski",
   "position": "C",
@@ -7696,21 +7711,6 @@
   "leafGP": 221,
   "careerGP": 967,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8475218,
-  "name": "Mattias Ekholm",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 966,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -7796,6 +7796,21 @@
   "iconic": false
  },
  {
+  "id": 8475692,
+  "name": "Mats Zuccarello",
+  "position": "R",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 964,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 700000294,
   "name": "Ed Belfour",
   "position": "G",
@@ -7812,21 +7827,6 @@
   "careerGP": 963,
   "teamCount": 5,
   "iconic": true
- },
- {
-  "id": 8475692,
-  "name": "Mats Zuccarello",
-  "position": "R",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 963,
-  "teamCount": 3,
-  "iconic": false
  },
  {
   "id": 8465058,
@@ -7990,6 +7990,21 @@
   "iconic": false
  },
  {
+  "id": 8475184,
+  "name": "Chris Kreider",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 959,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 700002323,
   "name": "Dennis Hull",
   "position": "L",
@@ -8001,21 +8016,6 @@
   "leafDecades": [],
   "leafGP": 0,
   "careerGP": 959,
-  "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8475184,
-  "name": "Chris Kreider",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 958,
   "teamCount": 2,
   "iconic": false
  },
@@ -8084,6 +8084,23 @@
   "iconic": false
  },
  {
+  "id": 8476879,
+  "name": "Cody Ceci",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2010s"
+  ],
+  "leafGP": 56,
+  "careerGP": 954,
+  "teamCount": 7,
+  "iconic": false
+ },
+ {
   "id": 700005146,
   "name": "Martin Straka",
   "position": "C",
@@ -8114,8 +8131,8 @@
   "iconic": false
  },
  {
-  "id": 8476879,
-  "name": "Cody Ceci",
+  "id": 8476853,
+  "name": "Morgan Rielly",
   "position": "D",
   "decadesActive": [
    "2010s",
@@ -8123,11 +8140,12 @@
   ],
   "everLeaf": true,
   "leafDecades": [
-   "2010s"
+   "2010s",
+   "2020s"
   ],
-  "leafGP": 56,
+  "leafGP": 953,
   "careerGP": 953,
-  "teamCount": 7,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -8161,6 +8179,21 @@
   "iconic": false
  },
  {
+  "id": 8476461,
+  "name": "Sean Couturier",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 953,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 8474031,
   "name": "Kevin Shattenkirk",
   "position": "D",
@@ -8173,21 +8206,6 @@
   "leafGP": 0,
   "careerGP": 952,
   "teamCount": 7,
-  "iconic": false
- },
- {
-  "id": 8476461,
-  "name": "Sean Couturier",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 952,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -8237,22 +8255,19 @@
   "iconic": false
  },
  {
-  "id": 8476853,
-  "name": "Morgan Rielly",
-  "position": "D",
+  "id": 8477492,
+  "name": "Nathan MacKinnon",
+  "position": "C",
   "decadesActive": [
    "2010s",
    "2020s"
   ],
-  "everLeaf": true,
-  "leafDecades": [
-   "2010s",
-   "2020s"
-  ],
-  "leafGP": 951,
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
   "careerGP": 951,
   "teamCount": 1,
-  "iconic": false
+  "iconic": true
  },
  {
   "id": 700001286,
@@ -8268,21 +8283,6 @@
   "careerGP": 951,
   "teamCount": 7,
   "iconic": false
- },
- {
-  "id": 8477492,
-  "name": "Nathan MacKinnon",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 950,
-  "teamCount": 1,
-  "iconic": true
  },
  {
   "id": 700005082,
@@ -8524,7 +8524,7 @@
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
-  "careerGP": 939,
+  "careerGP": 940,
   "teamCount": 3,
   "iconic": false
  },
@@ -8915,6 +8915,21 @@
   "iconic": false
  },
  {
+  "id": 8475151,
+  "name": "Kyle Palmieri",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 926,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 8474612,
   "name": "Travis Hamonic",
   "position": "D",
@@ -8943,21 +8958,6 @@
   "leafGP": 0,
   "careerGP": 925,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8475151,
-  "name": "Kyle Palmieri",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 925,
-  "teamCount": 4,
   "iconic": false
  },
  {
@@ -9272,6 +9272,36 @@
   "iconic": false
  },
  {
+  "id": 8477495,
+  "name": "Seth Jones",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 913,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
+  "id": 8475848,
+  "name": "Brendan Gallagher",
+  "position": "R",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 912,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 8476462,
   "name": "Dougie Hamilton",
   "position": "D",
@@ -9303,21 +9333,6 @@
   "iconic": false
  },
  {
-  "id": 8477495,
-  "name": "Seth Jones",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 912,
-  "teamCount": 4,
-  "iconic": false
- },
- {
   "id": 700003513,
   "name": "Tony McKegney",
   "position": "L",
@@ -9331,21 +9346,6 @@
   "leafGP": 0,
   "careerGP": 912,
   "teamCount": 7,
-  "iconic": false
- },
- {
-  "id": 8475848,
-  "name": "Brendan Gallagher",
-  "position": "R",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 911,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -9571,6 +9571,21 @@
   "iconic": false
  },
  {
+  "id": 8476292,
+  "name": "Ondrej Palat",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 906,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 700002592,
   "name": "Rick Kehoe",
   "position": "R",
@@ -9600,21 +9615,6 @@
   "leafGP": 0,
   "careerGP": 906,
   "teamCount": 6,
-  "iconic": false
- },
- {
-  "id": 8476292,
-  "name": "Ondrej Palat",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 905,
-  "teamCount": 3,
   "iconic": false
  },
  {
@@ -10284,22 +10284,6 @@
   "iconic": false
  },
  {
-  "id": 700001458,
-  "name": "Tony Esposito",
-  "position": "G",
-  "decadesActive": [
-   "1960s",
-   "1970s",
-   "1980s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 886,
-  "teamCount": 2,
-  "iconic": true
- },
- {
   "id": 8475188,
   "name": "Brayden McNabb",
   "position": "D",
@@ -10310,7 +10294,7 @@
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
-  "careerGP": 885,
+  "careerGP": 886,
   "teamCount": 3,
   "iconic": false
  },
@@ -10325,9 +10309,25 @@
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
-  "careerGP": 885,
+  "careerGP": 886,
   "teamCount": 5,
   "iconic": false
+ },
+ {
+  "id": 700001458,
+  "name": "Tony Esposito",
+  "position": "G",
+  "decadesActive": [
+   "1960s",
+   "1970s",
+   "1980s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 886,
+  "teamCount": 2,
+  "iconic": true
  },
  {
   "id": 700002897,
@@ -10392,6 +10392,21 @@
   "iconic": false
  },
  {
+  "id": 8477500,
+  "name": "Bo Horvat",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 882,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700005452,
   "name": "John Vanbiesbrouck",
   "position": "G",
@@ -10405,21 +10420,6 @@
   "leafGP": 0,
   "careerGP": 882,
   "teamCount": 5,
-  "iconic": false
- },
- {
-  "id": 8477500,
-  "name": "Bo Horvat",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 881,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -10465,6 +10465,23 @@
   "leafGP": 0,
   "careerGP": 881,
   "teamCount": 5,
+  "iconic": false
+ },
+ {
+  "id": 8475690,
+  "name": "Chris Tanev",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 88,
+  "careerGP": 880,
+  "teamCount": 4,
   "iconic": false
  },
  {
@@ -10557,23 +10574,6 @@
   "leafGP": 0,
   "careerGP": 878,
   "teamCount": 6,
-  "iconic": false
- },
- {
-  "id": 8475690,
-  "name": "Chris Tanev",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": true,
-  "leafDecades": [
-   "2020s"
-  ],
-  "leafGP": 86,
-  "careerGP": 878,
-  "teamCount": 4,
   "iconic": false
  },
  {
@@ -10781,6 +10781,21 @@
   "iconic": false
  },
  {
+  "id": 8476881,
+  "name": "Tomas Hertl",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 874,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700005799,
   "name": "Peter Zezel",
   "position": "C",
@@ -10795,21 +10810,6 @@
   "leafGP": 207,
   "careerGP": 873,
   "teamCount": 7,
-  "iconic": false
- },
- {
-  "id": 8476881,
-  "name": "Tomas Hertl",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 873,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -10840,6 +10840,21 @@
   "leafGP": 0,
   "careerGP": 872,
   "teamCount": 4,
+  "iconic": false
+ },
+ {
+  "id": 8476419,
+  "name": "Jean-Gabriel Pageau",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 872,
+  "teamCount": 2,
   "iconic": false
  },
  {
@@ -10876,21 +10891,6 @@
   "leafGP": 216,
   "careerGP": 871,
   "teamCount": 5,
-  "iconic": false
- },
- {
-  "id": 8476419,
-  "name": "Jean-Gabriel Pageau",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 871,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -11269,6 +11269,21 @@
   "iconic": false
  },
  {
+  "id": 8476483,
+  "name": "Rickard Rakell",
+  "position": "R",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 863,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 8468172,
   "name": "Ruslan Fedotenko",
   "position": "L",
@@ -11331,9 +11346,9 @@
   "iconic": false
  },
  {
-  "id": 8476483,
-  "name": "Rickard Rakell",
-  "position": "R",
+  "id": 8475768,
+  "name": "Jaden Schwartz",
+  "position": "L",
   "decadesActive": [
    "2010s",
    "2020s"
@@ -11342,7 +11357,7 @@
   "leafDecades": [],
   "leafGP": 0,
   "careerGP": 862,
-  "teamCount": 2,
+  "teamCount": 3,
   "iconic": false
  },
  {
@@ -11360,21 +11375,6 @@
   "careerGP": 861,
   "teamCount": 3,
   "iconic": true
- },
- {
-  "id": 8475768,
-  "name": "Jaden Schwartz",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 861,
-  "teamCount": 2,
-  "iconic": false
  },
  {
   "id": 700003090,
@@ -11489,6 +11489,21 @@
   "iconic": false
  },
  {
+  "id": 8477934,
+  "name": "Leon Draisaitl",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 856,
+  "teamCount": 1,
+  "iconic": true
+ },
+ {
   "id": 8476923,
   "name": "Damon Severson",
   "position": "D",
@@ -11502,21 +11517,6 @@
   "careerGP": 855,
   "teamCount": 2,
   "iconic": false
- },
- {
-  "id": 8477934,
-  "name": "Leon Draisaitl",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 855,
-  "teamCount": 1,
-  "iconic": true
  },
  {
   "id": 700001950,
@@ -12024,8 +12024,23 @@
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
+  "careerGP": 841,
+  "teamCount": 8,
+  "iconic": false
+ },
+ {
+  "id": 8477933,
+  "name": "Sam Reinhart",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
   "careerGP": 840,
-  "teamCount": 7,
+  "teamCount": 2,
   "iconic": false
  },
  {
@@ -12041,21 +12056,6 @@
   "leafGP": 0,
   "careerGP": 839,
   "teamCount": 5,
-  "iconic": false
- },
- {
-  "id": 8477933,
-  "name": "Sam Reinhart",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 839,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -12200,6 +12200,21 @@
   "iconic": false
  },
  {
+  "id": 8477956,
+  "name": "David Pastrnak",
+  "position": "R",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 834,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 700000214,
   "name": "Matthew Barnaby",
   "position": "R",
@@ -12259,21 +12274,6 @@
   "leafGP": 0,
   "careerGP": 833,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8477956,
-  "name": "David Pastrnak",
-  "position": "R",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 833,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -12371,6 +12371,21 @@
   "iconic": false
  },
  {
+  "id": 8478550,
+  "name": "Artemi Panarin",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 831,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 700002324,
   "name": "Jody Hull",
   "position": "R",
@@ -12417,21 +12432,6 @@
   "iconic": false
  },
  {
-  "id": 8478550,
-  "name": "Artemi Panarin",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 830,
-  "teamCount": 4,
-  "iconic": false
- },
- {
   "id": 700002642,
   "name": "Derek King",
   "position": "L",
@@ -12446,6 +12446,36 @@
   "leafGP": 161,
   "careerGP": 830,
   "teamCount": 4,
+  "iconic": false
+ },
+ {
+  "id": 8476854,
+  "name": "Hampus Lindholm",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 830,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
+  "id": 8478396,
+  "name": "Noah Hanifin",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 830,
+  "teamCount": 3,
   "iconic": false
  },
  {
@@ -12481,21 +12511,6 @@
   "iconic": false
  },
  {
-  "id": 8476854,
-  "name": "Hampus Lindholm",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 829,
-  "teamCount": 2,
-  "iconic": false
- },
- {
   "id": 700002477,
   "name": "Jim Johnson",
   "position": "D",
@@ -12516,21 +12531,6 @@
   "position": "G",
   "decadesActive": [
    "2000s",
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 829,
-  "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8478396,
-  "name": "Noah Hanifin",
-  "position": "D",
-  "decadesActive": [
    "2010s",
    "2020s"
   ],
@@ -12644,7 +12644,7 @@
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
-  "careerGP": 825,
+  "careerGP": 826,
   "teamCount": 4,
   "iconic": false
  },
@@ -12855,6 +12855,21 @@
   "iconic": false
  },
  {
+  "id": 8477499,
+  "name": "Rasmus Ristolainen",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 821,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700002573,
   "name": "Steve Kasper",
   "position": "C",
@@ -12912,21 +12927,6 @@
   "leafGP": 0,
   "careerGP": 820,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8477499,
-  "name": "Rasmus Ristolainen",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 820,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -13311,6 +13311,23 @@
   "iconic": false
  },
  {
+  "id": 8475683,
+  "name": "Sergei Bobrovsky",
+  "position": "G",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 1,
+  "careerGP": 807,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 8467545,
   "name": "Michael Ryder",
   "position": "R",
@@ -13343,9 +13360,9 @@
   "iconic": false
  },
  {
-  "id": 8475683,
-  "name": "Sergei Bobrovsky",
-  "position": "G",
+  "id": 8477932,
+  "name": "Aaron Ekblad",
+  "position": "D",
   "decadesActive": [
    "2010s",
    "2020s"
@@ -13353,8 +13370,23 @@
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
-  "careerGP": 806,
-  "teamCount": 3,
+  "careerGP": 805,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
+  "id": 8477493,
+  "name": "Aleksander Barkov",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 805,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -13403,8 +13435,8 @@
   "iconic": false
  },
  {
-  "id": 8477932,
-  "name": "Aaron Ekblad",
+  "id": 8477507,
+  "name": "Nikita Zadorov",
   "position": "D",
   "decadesActive": [
    "2010s",
@@ -13413,23 +13445,8 @@
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
-  "careerGP": 804,
-  "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8477493,
-  "name": "Aleksander Barkov",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 804,
-  "teamCount": 1,
+  "careerGP": 805,
+  "teamCount": 6,
   "iconic": false
  },
  {
@@ -13445,21 +13462,6 @@
   "leafGP": 0,
   "careerGP": 804,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8477507,
-  "name": "Nikita Zadorov",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 804,
-  "teamCount": 6,
   "iconic": false
  },
  {
@@ -13637,6 +13639,21 @@
   "iconic": false
  },
  {
+  "id": 8476455,
+  "name": "Gabriel Landeskog",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 799,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 700003945,
   "name": "Jeff Norton",
   "position": "D",
@@ -13718,8 +13735,8 @@
   "iconic": false
  },
  {
-  "id": 8476455,
-  "name": "Gabriel Landeskog",
+  "id": 8476921,
+  "name": "Jordan Martinook",
   "position": "L",
   "decadesActive": [
    "2010s",
@@ -13729,7 +13746,7 @@
   "leafDecades": [],
   "leafGP": 0,
   "careerGP": 798,
-  "teamCount": 1,
+  "teamCount": 2,
   "iconic": false
  },
  {
@@ -13845,21 +13862,6 @@
   "iconic": false
  },
  {
-  "id": 8476921,
-  "name": "Jordan Martinook",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 797,
-  "teamCount": 2,
-  "iconic": false
- },
- {
   "id": 700000156,
   "name": "P.J. Axelsson",
   "position": "L",
@@ -13936,6 +13938,21 @@
   "iconic": false
  },
  {
+  "id": 8478402,
+  "name": "Connor McDavid",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 795,
+  "teamCount": 1,
+  "iconic": true
+ },
+ {
   "id": 700002721,
   "name": "Igor Korolev",
   "position": "C",
@@ -13967,21 +13984,6 @@
   "leafGP": 0,
   "careerGP": 795,
   "teamCount": 4,
-  "iconic": true
- },
- {
-  "id": 8478402,
-  "name": "Connor McDavid",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 794,
-  "teamCount": 1,
   "iconic": true
  },
  {
@@ -14144,6 +14146,21 @@
   "iconic": false
  },
  {
+  "id": 8475208,
+  "name": "Brian Dumoulin",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 789,
+  "teamCount": 5,
+  "iconic": false
+ },
+ {
   "id": 8469555,
   "name": "Christian Ehrhoff",
   "position": "D",
@@ -14172,21 +14189,6 @@
   "leafGP": 0,
   "careerGP": 789,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8475208,
-  "name": "Brian Dumoulin",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 788,
-  "teamCount": 5,
   "iconic": false
  },
  {
@@ -14272,6 +14274,21 @@
   "iconic": false
  },
  {
+  "id": 8476479,
+  "name": "Phillip Danault",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 787,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 8460626,
   "name": "Bryce Salvador",
   "position": "D",
@@ -14350,21 +14367,6 @@
   "iconic": false
  },
  {
-  "id": 8476479,
-  "name": "Phillip Danault",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 786,
-  "teamCount": 3,
-  "iconic": false
- },
- {
   "id": 700001801,
   "name": "Warren Godfrey",
   "position": "D",
@@ -14420,7 +14422,7 @@
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
-  "careerGP": 784,
+  "careerGP": 785,
   "teamCount": 1,
   "iconic": false
  },
@@ -15205,6 +15207,21 @@
   "iconic": false
  },
  {
+  "id": 8477935,
+  "name": "Sam Bennett",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 768,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700001735,
   "name": "Stew Gavin",
   "position": "R",
@@ -15254,9 +15271,9 @@
   "iconic": false
  },
  {
-  "id": 8477935,
-  "name": "Sam Bennett",
-  "position": "C",
+  "id": 8475913,
+  "name": "Mark Stone",
+  "position": "R",
   "decadesActive": [
    "2010s",
    "2020s"
@@ -15313,21 +15330,6 @@
   "leafGP": 0,
   "careerGP": 766,
   "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8475913,
-  "name": "Mark Stone",
-  "position": "R",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 766,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -15531,6 +15533,21 @@
   "iconic": true
  },
  {
+  "id": 8476467,
+  "name": "Jamie Oleksiak",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 759,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 700003311,
   "name": "Mush March",
   "position": "R",
@@ -15562,6 +15579,23 @@
   "iconic": false
  },
  {
+  "id": 8476925,
+  "name": "Colton Sissons",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 2,
+  "careerGP": 758,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 700003427,
   "name": "Darren McCarty",
   "position": "R",
@@ -15574,21 +15608,6 @@
   "leafGP": 0,
   "careerGP": 758,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8476467,
-  "name": "Jamie Oleksiak",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 758,
-  "teamCount": 3,
   "iconic": false
  },
  {
@@ -15654,6 +15673,21 @@
   "iconic": false
  },
  {
+  "id": 8477940,
+  "name": "Nikolaj Ehlers",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 757,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 8471339,
   "name": "Ryan Callahan",
   "position": "R",
@@ -15669,8 +15703,8 @@
   "iconic": false
  },
  {
-  "id": 8476925,
-  "name": "Colton Sissons",
+  "id": 8478427,
+  "name": "Sebastian Aho",
   "position": "C",
   "decadesActive": [
    "2010s",
@@ -15679,23 +15713,8 @@
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
-  "careerGP": 756,
-  "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8477940,
-  "name": "Nikolaj Ehlers",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 756,
-  "teamCount": 2,
+  "careerGP": 757,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -15713,21 +15732,6 @@
   "leafGP": 349,
   "careerGP": 756,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8478427,
-  "name": "Sebastian Aho",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 756,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -15779,6 +15783,21 @@
   "iconic": false
  },
  {
+  "id": 8476448,
+  "name": "William Karlsson",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 753,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 700001465,
   "name": "Jack Evans",
   "position": "D",
@@ -15810,9 +15829,9 @@
   "iconic": true
  },
  {
-  "id": 8476448,
-  "name": "William Karlsson",
-  "position": "C",
+  "id": 8477845,
+  "name": "Trevor van Riemsdyk",
+  "position": "D",
   "decadesActive": [
    "2010s",
    "2020s"
@@ -15821,7 +15840,25 @@
   "leafDecades": [],
   "leafGP": 0,
   "careerGP": 752,
-  "teamCount": 3,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
+  "id": 8477939,
+  "name": "William Nylander",
+  "position": "R",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2010s",
+   "2020s"
+  ],
+  "leafGP": 752,
+  "careerGP": 752,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -15840,21 +15877,6 @@
   "iconic": false
  },
  {
-  "id": 8477845,
-  "name": "Trevor van Riemsdyk",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 751,
-  "teamCount": 3,
-  "iconic": false
- },
- {
   "id": 700005180,
   "name": "Niklas Sundstrom",
   "position": "R",
@@ -15867,24 +15889,6 @@
   "leafGP": 0,
   "careerGP": 750,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8477939,
-  "name": "William Nylander",
-  "position": "R",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": true,
-  "leafDecades": [
-   "2010s",
-   "2020s"
-  ],
-  "leafGP": 750,
-  "careerGP": 750,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -16094,6 +16098,23 @@
   "iconic": false
  },
  {
+  "id": 8476872,
+  "name": "Scott Laughton",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 63,
+  "careerGP": 746,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 700005264,
   "name": "Tim Taylor",
   "position": "C",
@@ -16186,20 +16207,18 @@
   "iconic": false
  },
  {
-  "id": 8476872,
-  "name": "Scott Laughton",
-  "position": "C",
+  "id": 8476906,
+  "name": "Shayne Gostisbehere",
+  "position": "D",
   "decadesActive": [
    "2010s",
    "2020s"
   ],
-  "everLeaf": true,
-  "leafDecades": [
-   "2020s"
-  ],
-  "leafGP": 63,
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
   "careerGP": 745,
-  "teamCount": 3,
+  "teamCount": 4,
   "iconic": false
  },
  {
@@ -16282,21 +16301,6 @@
    "1980s"
   ],
   "leafGP": 74,
-  "careerGP": 744,
-  "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8476906,
-  "name": "Shayne Gostisbehere",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
   "careerGP": 744,
   "teamCount": 4,
   "iconic": false
@@ -16469,6 +16473,24 @@
   "iconic": false
  },
  {
+  "id": 8478483,
+  "name": "Mitch Marner",
+  "position": "R",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2010s",
+   "2020s"
+  ],
+  "leafGP": 657,
+  "careerGP": 739,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 8469485,
   "name": "Derek Roy",
   "position": "C",
@@ -16498,24 +16520,6 @@
   "leafGP": 60,
   "careerGP": 738,
   "teamCount": 5,
-  "iconic": false
- },
- {
-  "id": 8478483,
-  "name": "Mitch Marner",
-  "position": "R",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": true,
-  "leafDecades": [
-   "2010s",
-   "2020s"
-  ],
-  "leafGP": 657,
-  "careerGP": 738,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -17078,6 +17082,23 @@
   "iconic": false
  },
  {
+  "id": 8476931,
+  "name": "Jake McCabe",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 242,
+  "careerGP": 725,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 700003694,
   "name": "Jaroslav Modry",
   "position": "D",
@@ -17201,20 +17222,18 @@
   "iconic": false
  },
  {
-  "id": 8476931,
-  "name": "Jake McCabe",
-  "position": "D",
+  "id": 8478439,
+  "name": "Travis Konecny",
+  "position": "R",
   "decadesActive": [
    "2010s",
    "2020s"
   ],
-  "everLeaf": true,
-  "leafDecades": [
-   "2020s"
-  ],
-  "leafGP": 240,
-  "careerGP": 723,
-  "teamCount": 3,
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 724,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -17245,21 +17264,6 @@
   "leafGP": 0,
   "careerGP": 723,
   "teamCount": 7,
-  "iconic": false
- },
- {
-  "id": 8478439,
-  "name": "Travis Konecny",
-  "position": "R",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 723,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -17706,6 +17710,21 @@
   "iconic": false
  },
  {
+  "id": 8477960,
+  "name": "Adrian Kempe",
+  "position": "R",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 712,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 8471679,
   "name": "Carey Price",
   "position": "G",
@@ -17752,18 +17771,21 @@
   "iconic": false
  },
  {
-  "id": 8477960,
-  "name": "Adrian Kempe",
-  "position": "R",
+  "id": 8475786,
+  "name": "Zach Hyman",
+  "position": "L",
   "decadesActive": [
    "2010s",
    "2020s"
   ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 711,
-  "teamCount": 1,
+  "everLeaf": true,
+  "leafDecades": [
+   "2010s",
+   "2020s"
+  ],
+  "leafGP": 345,
+  "careerGP": 712,
+  "teamCount": 2,
   "iconic": false
  },
  {
@@ -17825,24 +17847,6 @@
   "leafGP": 0,
   "careerGP": 711,
   "teamCount": 7,
-  "iconic": false
- },
- {
-  "id": 8475786,
-  "name": "Zach Hyman",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": true,
-  "leafDecades": [
-   "2010s",
-   "2020s"
-  ],
-  "leafGP": 345,
-  "careerGP": 711,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -17915,6 +17919,21 @@
   "decadesActive": [
    "2000s",
    "2010s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 709,
+  "teamCount": 6,
+  "iconic": false
+ },
+ {
+  "id": 8475235,
+  "name": "Nicolas Deslauriers",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
   ],
   "everLeaf": false,
   "leafDecades": [],
@@ -18001,21 +18020,6 @@
   "iconic": false
  },
  {
-  "id": 8475235,
-  "name": "Nicolas Deslauriers",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 708,
-  "teamCount": 6,
-  "iconic": false
- },
- {
   "id": 700001597,
   "name": "Peter Forsberg",
   "position": "C",
@@ -18095,6 +18099,21 @@
   "iconic": false
  },
  {
+  "id": 8478401,
+  "name": "Pavel Zacha",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 707,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 8470159,
   "name": "Boyd Gordon",
   "position": "C",
@@ -18110,9 +18129,9 @@
   "iconic": false
  },
  {
-  "id": 8478401,
-  "name": "Pavel Zacha",
-  "position": "C",
+  "id": 8476312,
+  "name": "Josh Manson",
+  "position": "D",
   "decadesActive": [
    "2010s",
    "2020s"
@@ -18122,6 +18141,21 @@
   "leafGP": 0,
   "careerGP": 706,
   "teamCount": 2,
+  "iconic": false
+ },
+ {
+  "id": 8476875,
+  "name": "Mike Matheson",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 706,
+  "teamCount": 3,
   "iconic": false
  },
  {
@@ -18173,21 +18207,6 @@
   "iconic": false
  },
  {
-  "id": 8476312,
-  "name": "Josh Manson",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 705,
-  "teamCount": 2,
-  "iconic": false
- },
- {
   "id": 8476442,
   "name": "Matt Nieto",
   "position": "L",
@@ -18203,9 +18222,9 @@
   "iconic": false
  },
  {
-  "id": 8476875,
-  "name": "Mike Matheson",
-  "position": "D",
+  "id": 8477416,
+  "name": "Oliver Bjorkstrand",
+  "position": "R",
   "decadesActive": [
    "2010s",
    "2020s"
@@ -18214,7 +18233,7 @@
   "leafDecades": [],
   "leafGP": 0,
   "careerGP": 705,
-  "teamCount": 3,
+  "teamCount": 4,
   "iconic": false
  },
  {
@@ -18307,21 +18326,6 @@
   "leafGP": 0,
   "careerGP": 704,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8477416,
-  "name": "Oliver Bjorkstrand",
-  "position": "R",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 704,
-  "teamCount": 3,
   "iconic": false
  },
  {
@@ -19047,6 +19051,39 @@
   "iconic": false
  },
  {
+  "id": 8479318,
+  "name": "Auston Matthews",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2010s",
+   "2020s"
+  ],
+  "leafGP": 691,
+  "careerGP": 691,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
+  "id": 8478403,
+  "name": "Jack Eichel",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 691,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700002894,
   "name": "Jacques Laperriere",
   "position": "D",
@@ -19140,21 +19177,6 @@
   "iconic": false
  },
  {
-  "id": 8478403,
-  "name": "Jack Eichel",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 690,
-  "teamCount": 2,
-  "iconic": false
- },
- {
   "id": 700003181,
   "name": "Paul MacDermid",
   "position": "R",
@@ -19167,24 +19189,6 @@
   "leafGP": 0,
   "careerGP": 690,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8479318,
-  "name": "Auston Matthews",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": true,
-  "leafDecades": [
-   "2010s",
-   "2020s"
-  ],
-  "leafGP": 689,
-  "careerGP": 689,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -19221,6 +19225,21 @@
   "iconic": false
  },
  {
+  "id": 8476981,
+  "name": "Josh Anderson",
+  "position": "R",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 689,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700003915,
   "name": "Chris Nilan",
   "position": "R",
@@ -19253,21 +19272,6 @@
   "leafGP": 73,
   "careerGP": 688,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8476981,
-  "name": "Josh Anderson",
-  "position": "R",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 688,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -19317,6 +19321,23 @@
   "iconic": false
  },
  {
+  "id": 8476441,
+  "name": "Joel Edmundson",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 9,
+  "careerGP": 686,
+  "teamCount": 6,
+  "iconic": false
+ },
+ {
   "id": 8473991,
   "name": "Karl Alzner",
   "position": "D",
@@ -19361,23 +19382,6 @@
   "leafGP": 0,
   "careerGP": 685,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8476441,
-  "name": "Joel Edmundson",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": true,
-  "leafDecades": [
-   "2020s"
-  ],
-  "leafGP": 9,
-  "careerGP": 685,
-  "teamCount": 6,
   "iconic": false
  },
  {
@@ -19910,6 +19914,21 @@
   "iconic": false
  },
  {
+  "id": 8479314,
+  "name": "Matthew Tkachuk",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 674,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700004334,
   "name": "Metro Prystai",
   "position": "C",
@@ -19940,6 +19959,21 @@
   "iconic": false
  },
  {
+  "id": 8477903,
+  "name": "Garnet Hathaway",
+  "position": "R",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 673,
+  "teamCount": 5,
+  "iconic": false
+ },
+ {
   "id": 8470614,
   "name": "Mark Stuart",
   "position": "D",
@@ -19967,36 +20001,6 @@
   "leafGP": 0,
   "careerGP": 673,
   "teamCount": 5,
-  "iconic": false
- },
- {
-  "id": 8479314,
-  "name": "Matthew Tkachuk",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 673,
-  "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8477903,
-  "name": "Garnet Hathaway",
-  "position": "R",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 672,
-  "teamCount": 4,
   "iconic": false
  },
  {
@@ -20045,6 +20049,21 @@
   "iconic": false
  },
  {
+  "id": 8477407,
+  "name": "Anthony Duclair",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 670,
+  "teamCount": 9,
+  "iconic": false
+ },
+ {
   "id": 700003584,
   "name": "Gerry Meehan",
   "position": "C",
@@ -20090,21 +20109,6 @@
   "leafGP": 0,
   "careerGP": 670,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8477407,
-  "name": "Anthony Duclair",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 669,
-  "teamCount": 9,
   "iconic": false
  },
  {
@@ -20171,6 +20175,21 @@
   "iconic": false
  },
  {
+  "id": 8477964,
+  "name": "Ivan Barbashev",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 668,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700000270,
   "name": "Don Beaupre",
   "position": "G",
@@ -20220,21 +20239,6 @@
   "leafGP": 187,
   "careerGP": 667,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8477964,
-  "name": "Ivan Barbashev",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 667,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -20351,6 +20355,21 @@
   "iconic": false
  },
  {
+  "id": 8476967,
+  "name": "Brett Kulak",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 664,
+  "teamCount": 5,
+  "iconic": false
+ },
+ {
   "id": 700002816,
   "name": "Elmer Lach",
   "position": "C",
@@ -20409,21 +20428,6 @@
   "leafGP": 0,
   "careerGP": 663,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8476967,
-  "name": "Brett Kulak",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 663,
-  "teamCount": 5,
   "iconic": false
  },
  {
@@ -20548,6 +20552,21 @@
   "iconic": false
  },
  {
+  "id": 8477476,
+  "name": "Artturi Lehkonen",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 661,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700004448,
   "name": "Mikael Renberg",
   "position": "R",
@@ -20582,6 +20601,21 @@
   "iconic": false
  },
  {
+  "id": 8477948,
+  "name": "Travis Sanheim",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 661,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 8475178,
   "name": "Zack Kassian",
   "position": "R",
@@ -20594,36 +20628,6 @@
   "leafGP": 0,
   "careerGP": 661,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8477476,
-  "name": "Artturi Lehkonen",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 660,
-  "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8477948,
-  "name": "Travis Sanheim",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 660,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -20801,6 +20805,21 @@
   "iconic": false
  },
  {
+  "id": 8475343,
+  "name": "Nic Dowd",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 658,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 700004021,
   "name": "Bobby Orr",
   "position": "D",
@@ -20858,21 +20877,6 @@
   "leafGP": 0,
   "careerGP": 657,
   "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8475343,
-  "name": "Nic Dowd",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 657,
-  "teamCount": 4,
   "iconic": false
  },
  {
@@ -21060,6 +21064,21 @@
   "iconic": false
  },
  {
+  "id": 8476469,
+  "name": "Joel Armia",
+  "position": "R",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 654,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 8474207,
   "name": "Nick Holden",
   "position": "D",
@@ -21102,21 +21121,6 @@
   "leafGP": 0,
   "careerGP": 653,
   "teamCount": 5,
-  "iconic": false
- },
- {
-  "id": 8476469,
-  "name": "Joel Armia",
-  "position": "R",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 653,
-  "teamCount": 4,
   "iconic": false
  },
  {
@@ -21652,6 +21656,21 @@
   "iconic": false
  },
  {
+  "id": 8476374,
+  "name": "Sean Kuraly",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 645,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700005130,
   "name": "Andre St. Laurent",
   "position": "C",
@@ -21727,21 +21746,6 @@
   "iconic": false
  },
  {
-  "id": 8476374,
-  "name": "Sean Kuraly",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 644,
-  "teamCount": 2,
-  "iconic": false
- },
- {
   "id": 700005106,
   "name": "Turner Stevenson",
   "position": "R",
@@ -21754,6 +21758,21 @@
   "leafGP": 0,
   "careerGP": 644,
   "teamCount": 3,
+  "iconic": false
+ },
+ {
+  "id": 8476917,
+  "name": "Adam Pelech",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 643,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -21786,21 +21805,6 @@
   "leafGP": 0,
   "careerGP": 643,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8476917,
-  "name": "Adam Pelech",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 642,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -22041,6 +22045,21 @@
   "iconic": false
  },
  {
+  "id": 8477506,
+  "name": "Ryan Pulock",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 637,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 8470609,
   "name": "Steve Bernier",
   "position": "R",
@@ -22129,21 +22148,6 @@
   "leafGP": 0,
   "careerGP": 636,
   "teamCount": 5,
-  "iconic": false
- },
- {
-  "id": 8477506,
-  "name": "Ryan Pulock",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 636,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -22240,6 +22244,21 @@
   "iconic": false
  },
  {
+  "id": 8477447,
+  "name": "Shea Theodore",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 635,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700004887,
   "name": "Craig Simpson",
   "position": "L",
@@ -22312,21 +22331,6 @@
   "leafGP": 0,
   "careerGP": 634,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8477447,
-  "name": "Shea Theodore",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 634,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -22487,6 +22491,21 @@
   "iconic": false
  },
  {
+  "id": 8478444,
+  "name": "Brock Boeser",
+  "position": "R",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 630,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 8479410,
   "name": "Mikhail Sergachev",
   "position": "D",
@@ -22562,21 +22581,6 @@
   "iconic": false
  },
  {
-  "id": 8478444,
-  "name": "Brock Boeser",
-  "position": "R",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 629,
-  "teamCount": 1,
-  "iconic": false
- },
- {
   "id": 8474125,
   "name": "Carl Gunnarsson",
   "position": "D",
@@ -22591,6 +22595,21 @@
    "2010s"
   ],
   "leafGP": 304,
+  "careerGP": 629,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
+  "id": 8478498,
+  "name": "Jake DeBrusk",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
   "careerGP": 629,
   "teamCount": 2,
   "iconic": false
@@ -22661,21 +22680,6 @@
   "leafGP": 580,
   "careerGP": 628,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8478498,
-  "name": "Jake DeBrusk",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 628,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -22928,6 +22932,23 @@
   "iconic": false
  },
  {
+  "id": 8479442,
+  "name": "Troy Stecher",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 60,
+  "careerGP": 626,
+  "teamCount": 7,
+  "iconic": false
+ },
+ {
   "id": 8471678,
   "name": "Benoit Pouliot",
   "position": "L",
@@ -23030,23 +23051,6 @@
   "leafGP": 0,
   "careerGP": 624,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8479442,
-  "name": "Troy Stecher",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": true,
-  "leafDecades": [
-   "2020s"
-  ],
-  "leafGP": 58,
-  "careerGP": 624,
-  "teamCount": 7,
   "iconic": false
  },
  {
@@ -23298,6 +23302,21 @@
   "iconic": false
  },
  {
+  "id": 8478397,
+  "name": "Rasmus Andersson",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 618,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 8477508,
   "name": "Curtis Lazar",
   "position": "C",
@@ -23340,21 +23359,6 @@
   "leafGP": 0,
   "careerGP": 617,
   "teamCount": 7,
-  "iconic": false
- },
- {
-  "id": 8478397,
-  "name": "Rasmus Andersson",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 617,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -23504,6 +23508,21 @@
   "iconic": false
  },
  {
+  "id": 8477989,
+  "name": "Christian Dvorak",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 615,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 700001683,
   "name": "Gerard Gallant",
   "position": "L",
@@ -23575,21 +23594,6 @@
   "leafGP": 0,
   "careerGP": 614,
   "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8477989,
-  "name": "Christian Dvorak",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 614,
-  "teamCount": 3,
   "iconic": false
  },
  {
@@ -23911,6 +23915,21 @@
   "iconic": false
  },
  {
+  "id": 8479398,
+  "name": "Samuel Girard",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 609,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 700003412,
   "name": "Andrew McBain",
   "position": "R",
@@ -23996,21 +24015,6 @@
   "decadesActive": [
    "1980s",
    "1990s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 608,
-  "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8479398,
-  "name": "Samuel Girard",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
   ],
   "everLeaf": false,
   "leafDecades": [],
@@ -24242,6 +24246,21 @@
   "iconic": false
  },
  {
+  "id": 8477969,
+  "name": "Marcus Pettersson",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 605,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 700000537,
   "name": "Nick Boynton",
   "position": "D",
@@ -24339,21 +24358,6 @@
   "leafGP": 0,
   "careerGP": 604,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8477969,
-  "name": "Marcus Pettersson",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 604,
-  "teamCount": 3,
   "iconic": false
  },
  {
@@ -24603,6 +24607,23 @@
   "iconic": false
  },
  {
+  "id": 8478458,
+  "name": "Jack Roslovic",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 2,
+  "careerGP": 597,
+  "teamCount": 6,
+  "iconic": false
+ },
+ {
   "id": 8462044,
   "name": "Jean-Sebastien Giguere",
   "position": "G",
@@ -24683,21 +24704,6 @@
   "leafGP": 0,
   "careerGP": 596,
   "teamCount": 7,
-  "iconic": false
- },
- {
-  "id": 8478458,
-  "name": "Jack Roslovic",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 595,
-  "teamCount": 5,
   "iconic": false
  },
  {
@@ -25220,21 +25226,6 @@
   "iconic": false
  },
  {
-  "id": 8480839,
-  "name": "Rasmus Dahlin",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 586,
-  "teamCount": 1,
-  "iconic": false
- },
- {
   "id": 8478569,
   "name": "Noel Acciari",
   "position": "C",
@@ -25247,8 +25238,23 @@
    "2020s"
   ],
   "leafGP": 23,
-  "careerGP": 585,
-  "teamCount": 5,
+  "careerGP": 586,
+  "teamCount": 6,
+  "iconic": false
+ },
+ {
+  "id": 8480839,
+  "name": "Rasmus Dahlin",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 586,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -25623,6 +25629,21 @@
   "iconic": false
  },
  {
+  "id": 8474593,
+  "name": "Jacob Markstrom",
+  "position": "G",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 579,
+  "teamCount": 5,
+  "iconic": false
+ },
+ {
   "id": 8471766,
   "name": "Jared Boll",
   "position": "R",
@@ -25665,21 +25686,6 @@
   "leafGP": 0,
   "careerGP": 578,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8474593,
-  "name": "Jacob Markstrom",
-  "position": "G",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 578,
-  "teamCount": 5,
   "iconic": false
  },
  {
@@ -25915,6 +25921,21 @@
   "iconic": false
  },
  {
+  "id": 8480801,
+  "name": "Brady Tkachuk",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 573,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 8479325,
   "name": "Charlie McAvoy",
   "position": "D",
@@ -25959,21 +25980,6 @@
   "leafGP": 38,
   "careerGP": 572,
   "teamCount": 8,
-  "iconic": false
- },
- {
-  "id": 8480801,
-  "name": "Brady Tkachuk",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 572,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -26162,6 +26168,23 @@
   "iconic": false
  },
  {
+  "id": 8477953,
+  "name": "Kasperi Kapanen",
+  "position": "R",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2010s"
+  ],
+  "leafGP": 202,
+  "careerGP": 569,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 700002891,
   "name": "Rick Lanz",
   "position": "D",
@@ -26274,18 +26297,18 @@
   "iconic": false
  },
  {
-  "id": 8477953,
-  "name": "Kasperi Kapanen",
-  "position": "R",
+  "id": 8477479,
+  "name": "Tyler Bertuzzi",
+  "position": "L",
   "decadesActive": [
    "2010s",
    "2020s"
   ],
   "everLeaf": true,
   "leafDecades": [
-   "2010s"
+   "2020s"
   ],
-  "leafGP": 202,
+  "leafGP": 80,
   "careerGP": 568,
   "teamCount": 4,
   "iconic": false
@@ -26366,23 +26389,6 @@
   "iconic": false
  },
  {
-  "id": 8477479,
-  "name": "Tyler Bertuzzi",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": true,
-  "leafDecades": [
-   "2020s"
-  ],
-  "leafGP": 80,
-  "careerGP": 567,
-  "teamCount": 4,
-  "iconic": false
- },
- {
   "id": 700000326,
   "name": "Doug Bentley",
   "position": "L",
@@ -26447,6 +26453,21 @@
   "iconic": false
  },
  {
+  "id": 8477987,
+  "name": "Ryan Donato",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 566,
+  "teamCount": 5,
+  "iconic": false
+ },
+ {
   "id": 8475176,
   "name": "Ryan Ellis",
   "position": "D",
@@ -26476,21 +26497,6 @@
   "careerGP": 565,
   "teamCount": 2,
   "iconic": true
- },
- {
-  "id": 8477987,
-  "name": "Ryan Donato",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 565,
-  "teamCount": 5,
-  "iconic": false
  },
  {
   "id": 700003758,
@@ -26630,6 +26636,21 @@
   "iconic": false
  },
  {
+  "id": 8478233,
+  "name": "Andrew Mangiapane",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 561,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 700001126,
   "name": "Bob Dailey",
   "position": "D",
@@ -26692,21 +26713,6 @@
   "iconic": false
  },
  {
-  "id": 8478233,
-  "name": "Andrew Mangiapane",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 560,
-  "teamCount": 4,
-  "iconic": false
- },
- {
   "id": 700003826,
   "name": "Rem Murray",
   "position": "L",
@@ -26732,8 +26738,23 @@
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
-  "careerGP": 557,
+  "careerGP": 558,
   "teamCount": 1,
+  "iconic": false
+ },
+ {
+  "id": 8478055,
+  "name": "Gustav Forsling",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 558,
+  "teamCount": 2,
   "iconic": false
  },
  {
@@ -26799,21 +26820,6 @@
   "careerGP": 557,
   "teamCount": 2,
   "iconic": true
- },
- {
-  "id": 8478055,
-  "name": "Gustav Forsling",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 557,
-  "teamCount": 2,
-  "iconic": false
  },
  {
   "id": 700005174,
@@ -27698,6 +27704,21 @@
   "iconic": false
  },
  {
+  "id": 8480012,
+  "name": "Elias Pettersson",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 546,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 8471664,
   "name": "Mason Raymond",
   "position": "L",
@@ -27728,21 +27749,6 @@
   "careerGP": 546,
   "teamCount": 2,
   "iconic": true
- },
- {
-  "id": 8480012,
-  "name": "Elias Pettersson",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 545,
-  "teamCount": 1,
-  "iconic": false
  },
  {
   "id": 700004386,
@@ -28110,6 +28116,21 @@
   "iconic": false
  },
  {
+  "id": 8478038,
+  "name": "Devon Toews",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 542,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700003303,
   "name": "Sylvio Mantha",
   "position": "D",
@@ -28152,21 +28173,6 @@
   "leafGP": 0,
   "careerGP": 541,
   "teamCount": 6,
-  "iconic": false
- },
- {
-  "id": 8478038,
-  "name": "Devon Toews",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 541,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -28309,6 +28315,23 @@
   "iconic": false
  },
  {
+  "id": 8477426,
+  "name": "Nick Paul",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 2,
+  "careerGP": 539,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 700003328,
   "name": "Danny Markov",
   "position": "D",
@@ -28339,6 +28362,21 @@
   "leafGP": 0,
   "careerGP": 538,
   "teamCount": 2,
+  "iconic": false
+ },
+ {
+  "id": 8480018,
+  "name": "Nick Suzuki",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 538,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -28386,36 +28424,6 @@
   "leafGP": 0,
   "careerGP": 537,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8477426,
-  "name": "Nick Paul",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 537,
-  "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8480018,
-  "name": "Nick Suzuki",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 537,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -28664,6 +28672,21 @@
   "iconic": false
  },
  {
+  "id": 8479425,
+  "name": "Filip Hronek",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 534,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700003401,
   "name": "Gary McAdam",
   "position": "L",
@@ -28696,21 +28719,6 @@
   "leafGP": 340,
   "careerGP": 534,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8479425,
-  "name": "Filip Hronek",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 533,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -29020,6 +29028,21 @@
   "iconic": false
  },
  {
+  "id": 8477478,
+  "name": "William Carrier",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 527,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 700005143,
   "name": "Blaine Stoughton",
   "position": "R",
@@ -29088,21 +29111,6 @@
   "decadesActive": [
    "1990s",
    "2000s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 526,
-  "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8477478,
-  "name": "William Carrier",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
   ],
   "everLeaf": false,
   "leafDecades": [],
@@ -29482,6 +29490,21 @@
   "iconic": false
  },
  {
+  "id": 8480039,
+  "name": "Martin Necas",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 520,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700001921,
   "name": "Bep Guidolin",
   "position": "L",
@@ -29523,21 +29546,6 @@
   "leafGP": 0,
   "careerGP": 519,
   "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8480039,
-  "name": "Martin Necas",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 519,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -29666,6 +29674,21 @@
   "iconic": false
  },
  {
+  "id": 8478882,
+  "name": "Vladislav Gavrikov",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 518,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 700004294,
   "name": "Babe Pratt",
   "position": "D",
@@ -29711,21 +29734,6 @@
   "leafGP": 0,
   "careerGP": 517,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8478882,
-  "name": "Vladislav Gavrikov",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 517,
-  "teamCount": 3,
   "iconic": false
  },
  {
@@ -29926,6 +29934,21 @@
   "iconic": false
  },
  {
+  "id": 8479999,
+  "name": "Casey Mittelstadt",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 510,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 700002513,
   "name": "Chris Joseph",
   "position": "D",
@@ -30003,21 +30026,6 @@
   "careerGP": 509,
   "teamCount": 2,
   "iconic": true
- },
- {
-  "id": 8479999,
-  "name": "Casey Mittelstadt",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 509,
-  "teamCount": 3,
-  "iconic": false
  },
  {
   "id": 700005603,
@@ -31186,6 +31194,36 @@
   "iconic": false
  },
  {
+  "id": 8479353,
+  "name": "Brett Howden",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 490,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
+  "id": 8475311,
+  "name": "Darcy Kuemper",
+  "position": "G",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 490,
+  "teamCount": 5,
+  "iconic": false
+ },
+ {
   "id": 700005025,
   "name": "John Sorrell",
   "position": "L",
@@ -31265,8 +31303,8 @@
   "iconic": true
  },
  {
-  "id": 8479353,
-  "name": "Brett Howden",
+  "id": 8477409,
+  "name": "Carter Verhaeghe",
   "position": "C",
   "decadesActive": [
    "2010s",
@@ -31277,21 +31315,6 @@
   "leafGP": 0,
   "careerGP": 489,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8475311,
-  "name": "Darcy Kuemper",
-  "position": "G",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 489,
-  "teamCount": 5,
   "iconic": false
  },
  {
@@ -31391,21 +31414,6 @@
   "leafGP": 304,
   "careerGP": 488,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8477409,
-  "name": "Carter Verhaeghe",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 488,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -31561,6 +31569,21 @@
   "iconic": false
  },
  {
+  "id": 8479323,
+  "name": "Adam Fox",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 487,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 700002858,
   "name": "Denny Lambert",
   "position": "L",
@@ -31602,21 +31625,6 @@
   "leafGP": 0,
   "careerGP": 487,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8479323,
-  "name": "Adam Fox",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 486,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -31667,21 +31675,6 @@
   "iconic": false
  },
  {
-  "id": 700004271,
-  "name": "Peter Popovic",
-  "position": "D",
-  "decadesActive": [
-   "1990s",
-   "2000s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 485,
-  "teamCount": 4,
-  "iconic": false
- },
- {
   "id": 8479675,
   "name": "Trevor Moore",
   "position": "L",
@@ -31694,8 +31687,23 @@
    "2010s"
   ],
   "leafGP": 52,
-  "careerGP": 485,
+  "careerGP": 486,
   "teamCount": 2,
+  "iconic": false
+ },
+ {
+  "id": 700004271,
+  "name": "Peter Popovic",
+  "position": "D",
+  "decadesActive": [
+   "1990s",
+   "2000s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 485,
+  "teamCount": 4,
   "iconic": false
  },
  {
@@ -31822,6 +31830,21 @@
   "iconic": true
  },
  {
+  "id": 8476873,
+  "name": "Mark Jankowski",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 483,
+  "teamCount": 5,
+  "iconic": false
+ },
+ {
   "id": 700001364,
   "name": "Richie Dunn",
   "position": "D",
@@ -31852,6 +31875,21 @@
   "iconic": false
  },
  {
+  "id": 8477950,
+  "name": "Tony DeAngelo",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 483,
+  "teamCount": 5,
+  "iconic": false
+ },
+ {
   "id": 8471231,
   "name": "Kyle Chipchura",
   "position": "C",
@@ -31864,21 +31902,6 @@
   "leafGP": 0,
   "careerGP": 482,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8476873,
-  "name": "Mark Jankowski",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 482,
-  "teamCount": 5,
   "iconic": false
  },
  {
@@ -31913,21 +31936,6 @@
   "leafGP": 1,
   "careerGP": 482,
   "teamCount": 6,
-  "iconic": false
- },
- {
-  "id": 8477950,
-  "name": "Tony DeAngelo",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 482,
-  "teamCount": 5,
   "iconic": false
  },
  {
@@ -32210,6 +32218,21 @@
   "iconic": false
  },
  {
+  "id": 8480336,
+  "name": "Sean Walker",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 477,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 8476994,
   "name": "Vinnie Hinostroza",
   "position": "C",
@@ -32259,27 +32282,27 @@
   "iconic": false
  },
  {
+  "id": 8478413,
+  "name": "Jordan Greenway",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 476,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 700002031,
   "name": "Ron Harris",
   "position": "D",
   "decadesActive": [
    "1960s",
    "1970s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 476,
-  "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8480336,
-  "name": "Sean Walker",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
   ],
   "everLeaf": false,
   "leafDecades": [],
@@ -32316,21 +32339,6 @@
   "leafGP": 0,
   "careerGP": 475,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8478413,
-  "name": "Jordan Greenway",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 475,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -32532,6 +32540,21 @@
   "iconic": false
  },
  {
+  "id": 8478472,
+  "name": "Mathieu Joseph",
+  "position": "R",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 472,
+  "teamCount": 5,
+  "iconic": false
+ },
+ {
   "id": 700000260,
   "name": "Paul Baxter",
   "position": "D",
@@ -32547,9 +32570,9 @@
   "iconic": false
  },
  {
-  "id": 8478472,
-  "name": "Mathieu Joseph",
-  "position": "R",
+  "id": 8480069,
+  "name": "Cale Makar",
+  "position": "D",
   "decadesActive": [
    "2010s",
    "2020s"
@@ -32558,7 +32581,7 @@
   "leafDecades": [],
   "leafGP": 0,
   "careerGP": 471,
-  "teamCount": 4,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -32589,21 +32612,6 @@
   "leafGP": 0,
   "careerGP": 470,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8480069,
-  "name": "Cale Makar",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 470,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -32670,6 +32678,21 @@
   "iconic": false
  },
  {
+  "id": 8480865,
+  "name": "Noah Dobson",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 469,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700002383,
   "name": "Art Jackson",
   "position": "C",
@@ -32685,21 +32708,6 @@
   "leafGP": 113,
   "careerGP": 468,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8480865,
-  "name": "Noah Dobson",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 468,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -32995,6 +33003,20 @@
   "iconic": true
  },
  {
+  "id": 8482109,
+  "name": "Alexis Lafrenière",
+  "position": "L",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 463,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 700004357,
   "name": "Deron Quint",
   "position": "D",
@@ -33037,20 +33059,6 @@
   "leafGP": 0,
   "careerGP": 463,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8482109,
-  "name": "Alexis Lafrenière",
-  "position": "L",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 462,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -33471,6 +33479,21 @@
   "iconic": false
  },
  {
+  "id": 8480762,
+  "name": "Eric Robinson",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 456,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 8480027,
   "name": "Jason Robertson",
   "position": "L",
@@ -33593,21 +33616,6 @@
   "iconic": false
  },
  {
-  "id": 8480762,
-  "name": "Eric Robinson",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 455,
-  "teamCount": 3,
-  "iconic": false
- },
- {
   "id": 8468789,
   "name": "Jason Williams",
   "position": "C",
@@ -33698,6 +33706,23 @@
   "iconic": false
  },
  {
+  "id": 8476927,
+  "name": "Teddy Blueger",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 2,
+  "careerGP": 455,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 8477353,
   "name": "Tyler Motte",
   "position": "C",
@@ -33772,6 +33797,21 @@
   "iconic": false
  },
  {
+  "id": 8476372,
+  "name": "Nick Seeler",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 454,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 700001246,
   "name": "Cecil Dillon",
   "position": "R",
@@ -33786,21 +33826,6 @@
   "iconic": false
  },
  {
-  "id": 8476372,
-  "name": "Nick Seeler",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 453,
-  "teamCount": 3,
-  "iconic": false
- },
- {
   "id": 700001575,
   "name": "Ron Flockhart",
   "position": "F",
@@ -33812,21 +33837,6 @@
   "leafGP": 0,
   "careerGP": 453,
   "teamCount": 5,
-  "iconic": false
- },
- {
-  "id": 8476927,
-  "name": "Teddy Blueger",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 453,
-  "teamCount": 3,
   "iconic": false
  },
  {
@@ -34148,6 +34158,21 @@
   "iconic": true
  },
  {
+  "id": 8478109,
+  "name": "Victor Olofsson",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 449,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 8476975,
   "name": "Cedric Paquette",
   "position": "C",
@@ -34160,6 +34185,21 @@
   "leafGP": 0,
   "careerGP": 448,
   "teamCount": 4,
+  "iconic": false
+ },
+ {
+  "id": 8480185,
+  "name": "Eetu Luostarinen",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 448,
+  "teamCount": 2,
   "iconic": false
  },
  {
@@ -34207,21 +34247,6 @@
   "iconic": false
  },
  {
-  "id": 8478109,
-  "name": "Victor Olofsson",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 448,
-  "teamCount": 4,
-  "iconic": false
- },
- {
   "id": 700000591,
   "name": "Bob Brooke",
   "position": "R",
@@ -34248,21 +34273,6 @@
   "leafGP": 0,
   "careerGP": 447,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8480185,
-  "name": "Eetu Luostarinen",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 447,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -34556,6 +34566,23 @@
   "iconic": false
  },
  {
+  "id": 8478462,
+  "name": "Nicolas Roy",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 59,
+  "careerGP": 444,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 700002852,
   "name": "Patrick Lalime",
   "position": "G",
@@ -34614,23 +34641,6 @@
   "leafGP": 0,
   "careerGP": 443,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8478462,
-  "name": "Nicolas Roy",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": true,
-  "leafDecades": [
-   "2020s"
-  ],
-  "leafGP": 59,
-  "careerGP": 443,
-  "teamCount": 4,
   "iconic": false
  },
  {
@@ -34710,6 +34720,20 @@
   "iconic": false
  },
  {
+  "id": 8480817,
+  "name": "K'Andre Miller",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 441,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700004143,
   "name": "Mike Pelyk",
   "position": "D",
@@ -34740,20 +34764,6 @@
   "leafGP": 0,
   "careerGP": 440,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8480817,
-  "name": "K'Andre Miller",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 440,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -35006,6 +35016,21 @@
   "iconic": false
  },
  {
+  "id": 8481481,
+  "name": "Blake Lizotte",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 435,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700002311,
   "name": "Brent Hughes",
   "position": "D",
@@ -35018,6 +35043,21 @@
   "leafGP": 0,
   "careerGP": 435,
   "teamCount": 5,
+  "iconic": false
+ },
+ {
+  "id": 8477365,
+  "name": "Connor Clifton",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 435,
+  "teamCount": 3,
   "iconic": false
  },
  {
@@ -35081,21 +35121,6 @@
   "iconic": false
  },
  {
-  "id": 8481481,
-  "name": "Blake Lizotte",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 434,
-  "teamCount": 2,
-  "iconic": false
- },
- {
   "id": 700002259,
   "name": "Bronco Horvath",
   "position": "C",
@@ -35110,21 +35135,6 @@
   "leafGP": 10,
   "careerGP": 434,
   "teamCount": 6,
-  "iconic": false
- },
- {
-  "id": 8477365,
-  "name": "Connor Clifton",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 434,
-  "teamCount": 3,
   "iconic": false
  },
  {
@@ -35255,6 +35265,21 @@
   "iconic": false
  },
  {
+  "id": 8480803,
+  "name": "Evan Bouchard",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 430,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 8469684,
   "name": "Milan Jurcina",
   "position": "D",
@@ -35363,21 +35388,6 @@
   "iconic": false
  },
  {
-  "id": 8480803,
-  "name": "Evan Bouchard",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 429,
-  "teamCount": 1,
-  "iconic": false
- },
- {
   "id": 700001412,
   "name": "Gerry Ehman",
   "position": "R",
@@ -35409,6 +35419,21 @@
   "leafGP": 0,
   "careerGP": 429,
   "teamCount": 1,
+  "iconic": false
+ },
+ {
+  "id": 8480015,
+  "name": "Owen Tippett",
+  "position": "R",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 429,
+  "teamCount": 2,
   "iconic": false
  },
  {
@@ -35455,21 +35480,6 @@
   "leafGP": 283,
   "careerGP": 428,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8480015,
-  "name": "Owen Tippett",
-  "position": "R",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 428,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -35631,6 +35641,21 @@
   "iconic": false
  },
  {
+  "id": 8479998,
+  "name": "Mikey Anderson",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 426,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 8479980,
   "name": "Nicolas Hague",
   "position": "D",
@@ -35737,21 +35762,6 @@
   "iconic": false
  },
  {
-  "id": 8479998,
-  "name": "Mikey Anderson",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 425,
-  "teamCount": 1,
-  "iconic": false
- },
- {
   "id": 8477454,
   "name": "Adam Erne",
   "position": "L",
@@ -35780,6 +35790,21 @@
   "careerGP": 424,
   "teamCount": 3,
   "iconic": true
+ },
+ {
+  "id": 8480009,
+  "name": "Eeli Tolvanen",
+  "position": "R",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 424,
+  "teamCount": 3,
+  "iconic": false
  },
  {
   "id": 700001981,
@@ -35825,21 +35850,6 @@
   "leafDecades": [],
   "leafGP": 0,
   "careerGP": 424,
-  "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8480009,
-  "name": "Eeli Tolvanen",
-  "position": "R",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 423,
   "teamCount": 2,
   "iconic": false
  },
@@ -36061,6 +36071,21 @@
   "iconic": false
  },
  {
+  "id": 8478133,
+  "name": "Jake Evans",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 419,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 700005324,
   "name": "Mattias Timander",
   "position": "D",
@@ -36137,21 +36162,6 @@
   "careerGP": 418,
   "teamCount": 2,
   "iconic": true
- },
- {
-  "id": 8478133,
-  "name": "Jake Evans",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 418,
-  "teamCount": 1,
-  "iconic": false
  },
  {
   "id": 8478047,
@@ -36394,6 +36404,21 @@
   "iconic": false
  },
  {
+  "id": 8479987,
+  "name": "Morgan Geekie",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 415,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 700005647,
   "name": "Art Wiebe",
   "position": "D",
@@ -36406,21 +36431,6 @@
   "leafGP": 0,
   "careerGP": 414,
   "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8479987,
-  "name": "Morgan Geekie",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 414,
-  "teamCount": 3,
   "iconic": false
  },
  {
@@ -36529,6 +36539,21 @@
   "iconic": false
  },
  {
+  "id": 8479365,
+  "name": "Trent Frederic",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 413,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700003481,
   "name": "Jim McFadden",
   "position": "C",
@@ -36556,21 +36581,6 @@
   "leafGP": 0,
   "careerGP": 412,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8479365,
-  "name": "Trent Frederic",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 412,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -37736,6 +37746,21 @@
   "iconic": false
  },
  {
+  "id": 8478859,
+  "name": "Niko Mikkola",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 397,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 700002855,
   "name": "Ron Lalonde",
   "position": "C",
@@ -37805,21 +37830,6 @@
   "leafGP": 0,
   "careerGP": 396,
   "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8478859,
-  "name": "Niko Mikkola",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 396,
-  "teamCount": 3,
   "iconic": false
  },
  {
@@ -38620,6 +38630,21 @@
   "iconic": false
  },
  {
+  "id": 8478468,
+  "name": "Jeremy Lauzon",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 385,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 700004526,
   "name": "Phil Roberto",
   "position": "R",
@@ -38677,21 +38702,6 @@
   "leafGP": 0,
   "careerGP": 384,
   "teamCount": 5,
-  "iconic": false
- },
- {
-  "id": 8478468,
-  "name": "Jeremy Lauzon",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 384,
-  "teamCount": 4,
   "iconic": false
  },
  {
@@ -39215,6 +39225,22 @@
   "iconic": false
  },
  {
+  "id": 8479520,
+  "name": "Brandon Duhaime",
+  "position": "L",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 2,
+  "careerGP": 377,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 8476412,
   "name": "Jordan Binnington",
   "position": "G",
@@ -39241,20 +39267,6 @@
   "leafGP": 0,
   "careerGP": 377,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8479520,
-  "name": "Brandon Duhaime",
-  "position": "L",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 375,
-  "teamCount": 3,
   "iconic": false
  },
  {
@@ -39408,6 +39420,21 @@
   "iconic": false
  },
  {
+  "id": 8478840,
+  "name": "Will Borgen",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 374,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 8474736,
   "name": "Zac Rinaldo",
   "position": "C",
@@ -39528,21 +39555,6 @@
   "iconic": false
  },
  {
-  "id": 8478840,
-  "name": "Will Borgen",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 373,
-  "teamCount": 3,
-  "iconic": false
- },
- {
   "id": 8473588,
   "name": "Erik Condra",
   "position": "R",
@@ -39604,6 +39616,20 @@
   "iconic": false
  },
  {
+  "id": 8479661,
+  "name": "Tanner Jeannot",
+  "position": "L",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 372,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 700003298,
   "name": "Bob Manno",
   "position": "D",
@@ -39636,20 +39662,6 @@
   "iconic": false
  },
  {
-  "id": 8479661,
-  "name": "Tanner Jeannot",
-  "position": "L",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 371,
-  "teamCount": 4,
-  "iconic": false
- },
- {
   "id": 700002811,
   "name": "Yvon Labre",
   "position": "D",
@@ -39661,6 +39673,35 @@
   "leafDecades": [],
   "leafGP": 0,
   "careerGP": 371,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
+  "id": 8481014,
+  "name": "Alexander Romanov",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 370,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
+  "id": 8478851,
+  "name": "Alexandre Carrier",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 370,
   "teamCount": 2,
   "iconic": false
  },
@@ -39682,8 +39723,8 @@
   "iconic": false
  },
  {
-  "id": 8481014,
-  "name": "Alexander Romanov",
+  "id": 8482073,
+  "name": "Braden Schneider",
   "position": "D",
   "decadesActive": [
    "2020s"
@@ -39692,22 +39733,7 @@
   "leafDecades": [],
   "leafGP": 0,
   "careerGP": 369,
-  "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8478851,
-  "name": "Alexandre Carrier",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 369,
-  "teamCount": 2,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -39723,6 +39749,20 @@
   "leafGP": 0,
   "careerGP": 369,
   "teamCount": 3,
+  "iconic": false
+ },
+ {
+  "id": 8481540,
+  "name": "Cole Caufield",
+  "position": "R",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 369,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -39787,34 +39827,6 @@
   "iconic": false
  },
  {
-  "id": 8482073,
-  "name": "Braden Schneider",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 368,
-  "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8481540,
-  "name": "Cole Caufield",
-  "position": "R",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 368,
-  "teamCount": 1,
-  "iconic": false
- },
- {
   "id": 8476278,
   "name": "Colin Blackwell",
   "position": "C",
@@ -39859,6 +39871,20 @@
   "leafGP": 0,
   "careerGP": 368,
   "teamCount": 6,
+  "iconic": false
+ },
+ {
+  "id": 8480813,
+  "name": "Joseph Veleno",
+  "position": "C",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 368,
+  "teamCount": 4,
   "iconic": false
  },
  {
@@ -39980,20 +40006,6 @@
   "leafGP": 0,
   "careerGP": 367,
   "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8480813,
-  "name": "Joe Veleno",
-  "position": "C",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 367,
-  "teamCount": 3,
   "iconic": false
  },
  {
@@ -40382,6 +40394,20 @@
   "iconic": false
  },
  {
+  "id": 8482113,
+  "name": "Anton Lundell",
+  "position": "C",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 360,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 8470886,
   "name": "Clayton Stoner",
   "position": "D",
@@ -40455,20 +40481,6 @@
   "leafGP": 0,
   "careerGP": 360,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8482113,
-  "name": "Anton Lundell",
-  "position": "C",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 359,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -40760,6 +40772,22 @@
   "iconic": false
  },
  {
+  "id": 8481122,
+  "name": "Simon Benoit",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 215,
+  "careerGP": 353,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 700005331,
   "name": "Daniel Tjarnqvist",
   "position": "D",
@@ -40846,22 +40874,6 @@
   "leafGP": 0,
   "careerGP": 352,
   "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8481122,
-  "name": "Simon Benoit",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": true,
-  "leafDecades": [
-   "2020s"
-  ],
-  "leafGP": 215,
-  "careerGP": 352,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -41083,6 +41095,20 @@
   "iconic": false
  },
  {
+  "id": 8481533,
+  "name": "Trevor Zegras",
+  "position": "C",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 350,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700003908,
   "name": "Frank Nighbor",
   "position": "C",
@@ -41167,20 +41193,6 @@
   "decadesActive": [
    "1920s",
    "1930s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 349,
-  "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8481533,
-  "name": "Trevor Zegras",
-  "position": "C",
-  "decadesActive": [
-   "2020s"
   ],
   "everLeaf": false,
   "leafDecades": [],
@@ -41774,6 +41786,21 @@
   "iconic": false
  },
  {
+  "id": 8479336,
+  "name": "Carl Grundstrom",
+  "position": "R",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 340,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 8476999,
   "name": "Linus Ullmark",
   "position": "G",
@@ -41786,6 +41813,34 @@
   "leafGP": 0,
   "careerGP": 340,
   "teamCount": 3,
+  "iconic": false
+ },
+ {
+  "id": 8480448,
+  "name": "Parker Kelly",
+  "position": "C",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 340,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
+  "id": 8482124,
+  "name": "Quinton Byfield",
+  "position": "R",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 340,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -41804,18 +41859,17 @@
   "iconic": false
  },
  {
-  "id": 8479336,
-  "name": "Carl Grundstrom",
-  "position": "R",
+  "id": 8481618,
+  "name": "Alex Newhook",
+  "position": "C",
   "decadesActive": [
-   "2010s",
    "2020s"
   ],
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
   "careerGP": 339,
-  "teamCount": 3,
+  "teamCount": 2,
   "iconic": false
  },
  {
@@ -41831,48 +41885,6 @@
   "leafGP": 0,
   "careerGP": 339,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8480448,
-  "name": "Parker Kelly",
-  "position": "C",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 339,
-  "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8482124,
-  "name": "Quinton Byfield",
-  "position": "R",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 339,
-  "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8481618,
-  "name": "Alex Newhook",
-  "position": "C",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 338,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -42038,6 +42050,20 @@
   "iconic": false
  },
  {
+  "id": 8478970,
+  "name": "Jalen Chatfield",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 336,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700005567,
   "name": "Jason Ward",
   "position": "R",
@@ -42140,20 +42166,6 @@
   "leafGP": 0,
   "careerGP": 335,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8478970,
-  "name": "Jalen Chatfield",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 335,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -42600,6 +42612,20 @@
   "iconic": false
  },
  {
+  "id": 8481524,
+  "name": "Bowen Byram",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 329,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 8473932,
   "name": "Darroll Powe",
   "position": "C",
@@ -42670,20 +42696,6 @@
   "leafGP": 0,
   "careerGP": 329,
   "teamCount": 5,
-  "iconic": false
- },
- {
-  "id": 8481524,
-  "name": "Bowen Byram",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 328,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -42898,6 +42910,21 @@
   "iconic": false
  },
  {
+  "id": 8477465,
+  "name": "Tristan Jarry",
+  "position": "G",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 327,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700003175,
   "name": "Vic Lynn",
   "position": "L",
@@ -42962,6 +42989,21 @@
   "iconic": false
  },
  {
+  "id": 8478048,
+  "name": "Igor Shesterkin",
+  "position": "G",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 326,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 700000420,
   "name": "Rick Blight",
   "position": "R",
@@ -42991,21 +43033,6 @@
   "iconic": false
  },
  {
-  "id": 8477465,
-  "name": "Tristan Jarry",
-  "position": "G",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 326,
-  "teamCount": 2,
-  "iconic": false
- },
- {
   "id": 700002821,
   "name": "Andre Lacroix",
   "position": "C",
@@ -43024,21 +43051,6 @@
   "id": 8479346,
   "name": "Dillon Dube",
   "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 325,
-  "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8478048,
-  "name": "Igor Shesterkin",
-  "position": "G",
   "decadesActive": [
    "2010s",
    "2020s"
@@ -43200,6 +43212,20 @@
   "iconic": false
  },
  {
+  "id": 8482055,
+  "name": "Drew O'Connor",
+  "position": "L",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 324,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700002029,
   "name": "Jim Harrison",
   "position": "C",
@@ -43339,20 +43365,6 @@
   "leafGP": 0,
   "careerGP": 323,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8482055,
-  "name": "Drew O'Connor",
-  "position": "L",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 323,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -43538,6 +43550,35 @@
   "iconic": false
  },
  {
+  "id": 8482175,
+  "name": "JJ Peterka",
+  "position": "R",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 321,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
+  "id": 8478013,
+  "name": "Jake Walman",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 321,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 700003158,
   "name": "Len Lunde",
   "position": "C",
@@ -43670,35 +43711,6 @@
   "leafGP": 0,
   "careerGP": 320,
   "teamCount": 5,
-  "iconic": false
- },
- {
-  "id": 8482175,
-  "name": "JJ Peterka",
-  "position": "R",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 320,
-  "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8478013,
-  "name": "Jake Walman",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 320,
-  "teamCount": 4,
   "iconic": false
  },
  {
@@ -43838,6 +43850,20 @@
   "iconic": false
  },
  {
+  "id": 8480220,
+  "name": "Noah Cates",
+  "position": "L",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 318,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 700004452,
   "name": "Pascal Rheaume",
   "position": "C",
@@ -43896,6 +43922,22 @@
   "leafGP": 0,
   "careerGP": 317,
   "teamCount": 5,
+  "iconic": false
+ },
+ {
+  "id": 8480980,
+  "name": "Connor Dewar",
+  "position": "C",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 48,
+  "careerGP": 317,
+  "teamCount": 3,
   "iconic": false
  },
  {
@@ -43958,20 +44000,6 @@
   "iconic": false
  },
  {
-  "id": 8480220,
-  "name": "Noah Cates",
-  "position": "L",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 317,
-  "teamCount": 1,
-  "iconic": false
- },
- {
   "id": 700000925,
   "name": "Real Cloutier",
   "position": "R",
@@ -44030,22 +44058,6 @@
   "careerGP": 316,
   "teamCount": 1,
   "iconic": true
- },
- {
-  "id": 8480980,
-  "name": "Connor Dewar",
-  "position": "C",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": true,
-  "leafDecades": [
-   "2020s"
-  ],
-  "leafGP": 48,
-  "careerGP": 316,
-  "teamCount": 3,
-  "iconic": false
  },
  {
   "id": 700001191,
@@ -44463,6 +44475,20 @@
   "iconic": false
  },
  {
+  "id": 8481546,
+  "name": "Cam York",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 310,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 700004311,
   "name": "Joe Primeau",
   "position": "C",
@@ -44579,20 +44605,6 @@
   "iconic": false
  },
  {
-  "id": 8481546,
-  "name": "Cam York",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 309,
-  "teamCount": 1,
-  "iconic": false
- },
- {
   "id": 700004453,
   "name": "Damian Rhodes",
   "position": "G",
@@ -44622,6 +44634,20 @@
   "leafGP": 0,
   "careerGP": 309,
   "teamCount": 3,
+  "iconic": false
+ },
+ {
+  "id": 8478009,
+  "name": "Ilya Sorokin",
+  "position": "G",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 309,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -44699,20 +44725,6 @@
   "leafGP": 67,
   "careerGP": 308,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8478009,
-  "name": "Ilya Sorokin",
-  "position": "G",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 308,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -44806,6 +44818,21 @@
   "iconic": false
  },
  {
+  "id": 8481523,
+  "name": "Kirby Dach",
+  "position": "C",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 307,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 8477073,
   "name": "Kurtis MacDermid",
   "position": "L",
@@ -44880,21 +44907,6 @@
   "iconic": false
  },
  {
-  "id": 8481523,
-  "name": "Kirby Dach",
-  "position": "C",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 306,
-  "teamCount": 2,
-  "iconic": false
- },
- {
   "id": 700005392,
   "name": "Lou Trudel",
   "position": "L",
@@ -44907,6 +44919,21 @@
   "leafGP": 0,
   "careerGP": 306,
   "teamCount": 2,
+  "iconic": false
+ },
+ {
+  "id": 8479368,
+  "name": "Max Jones",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 306,
+  "teamCount": 3,
   "iconic": false
  },
  {
@@ -44986,21 +45013,6 @@
   "id": 8476326,
   "name": "Josh Archibald",
   "position": "R",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 305,
-  "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8479368,
-  "name": "Max Jones",
-  "position": "L",
   "decadesActive": [
    "2010s",
    "2020s"
@@ -45146,6 +45158,20 @@
   "iconic": false
  },
  {
+  "id": 8480434,
+  "name": "Sean Durzi",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 303,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 700001826,
   "name": "Tom Gorence",
   "position": "R",
@@ -45220,20 +45246,6 @@
   "iconic": false
  },
  {
-  "id": 8480434,
-  "name": "Sean Durzi",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 302,
-  "teamCount": 3,
-  "iconic": false
- },
- {
   "id": 700000358,
   "name": "Serge Bernier",
   "position": "C",
@@ -45295,6 +45307,20 @@
   "iconic": false
  },
  {
+  "id": 8481617,
+  "name": "Vasily Podkolzin",
+  "position": "R",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 302,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700003403,
   "name": "Chris McAllister",
   "position": "D",
@@ -45347,20 +45373,6 @@
   "position": "C",
   "decadesActive": [
    "2010s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 301,
-  "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8481617,
-  "name": "Vasily Podkolzin",
-  "position": "R",
-  "decadesActive": [
-   "2020s"
   ],
   "everLeaf": false,
   "leafDecades": [],
@@ -45629,6 +45641,20 @@
   "iconic": false
  },
  {
+  "id": 8481032,
+  "name": "Paul Cotter",
+  "position": "L",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 297,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 8473526,
   "name": "Peter Mueller",
   "position": "C",
@@ -45675,6 +45701,36 @@
   "iconic": false
  },
  {
+  "id": 8482142,
+  "name": "Jamie Drysdale",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 296,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
+  "id": 8481711,
+  "name": "Matias Maccelli",
+  "position": "L",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 71,
+  "careerGP": 296,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 700004346,
   "name": "Nelson Pyatt",
   "position": "C",
@@ -45686,34 +45742,6 @@
   "leafGP": 0,
   "careerGP": 296,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8481032,
-  "name": "Paul Cotter",
-  "position": "L",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 296,
-  "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8482142,
-  "name": "Jamie Drysdale",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 295,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -45744,22 +45772,6 @@
    "2010s"
   ],
   "leafGP": 16,
-  "careerGP": 295,
-  "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8481711,
-  "name": "Matias Maccelli",
-  "position": "L",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": true,
-  "leafDecades": [
-   "2020s"
-  ],
-  "leafGP": 71,
   "careerGP": 295,
   "teamCount": 3,
   "iconic": false
@@ -45824,6 +45836,36 @@
   "iconic": false
  },
  {
+  "id": 8480893,
+  "name": "Kirill Marchenko",
+  "position": "R",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 2,
+  "careerGP": 294,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
+  "id": 8482062,
+  "name": "Cole Smith",
+  "position": "R",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 293,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 700003170,
   "name": "Gary Lupul",
   "position": "C",
@@ -45854,20 +45896,6 @@
   "iconic": false
  },
  {
-  "id": 8482062,
-  "name": "Cole Smith",
-  "position": "R",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 292,
-  "teamCount": 2,
-  "iconic": false
- },
- {
   "id": 700004180,
   "name": "Gord Pettinger",
   "position": "C",
@@ -45879,20 +45907,6 @@
   "leafGP": 0,
   "careerGP": 292,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8480893,
-  "name": "Kirill Marchenko",
-  "position": "R",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 292,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -45910,6 +45924,21 @@
   "leafGP": 55,
   "careerGP": 292,
   "teamCount": 7,
+  "iconic": false
+ },
+ {
+  "id": 8478406,
+  "name": "Mackenzie Blackwood",
+  "position": "G",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 292,
+  "teamCount": 3,
   "iconic": false
  },
  {
@@ -46032,21 +46061,6 @@
   "leafGP": 0,
   "careerGP": 291,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8478406,
-  "name": "Mackenzie Blackwood",
-  "position": "G",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 291,
-  "teamCount": 3,
   "iconic": false
  },
  {
@@ -46375,6 +46389,20 @@
   "iconic": false
  },
  {
+  "id": 8480355,
+  "name": "Mark Kastelic",
+  "position": "C",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 288,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700002775,
   "name": "Mark Kumpel",
   "position": "R",
@@ -46435,20 +46463,6 @@
   "leafGP": 49,
   "careerGP": 287,
   "teamCount": 5,
-  "iconic": false
- },
- {
-  "id": 8480355,
-  "name": "Mark Kastelic",
-  "position": "C",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 287,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -46590,6 +46604,20 @@
   "iconic": false
  },
  {
+  "id": 8478438,
+  "name": "Tommy Novak",
+  "position": "C",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 286,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700002460,
   "name": "Trevor Johansen",
   "position": "D",
@@ -46670,17 +46698,18 @@
   "iconic": false
  },
  {
-  "id": 8478438,
-  "name": "Tommy Novak",
-  "position": "C",
+  "id": 8480074,
+  "name": "Alexandre Texier",
+  "position": "L",
   "decadesActive": [
+   "2010s",
    "2020s"
   ],
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
-  "careerGP": 285,
-  "teamCount": 2,
+  "careerGP": 284,
+  "teamCount": 3,
   "iconic": false
  },
  {
@@ -46746,21 +46775,6 @@
   "iconic": false
  },
  {
-  "id": 8480074,
-  "name": "Alexandre Texier",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 283,
-  "teamCount": 3,
-  "iconic": false
- },
- {
   "id": 700001197,
   "name": "Andy Delmore",
   "position": "D",
@@ -46818,6 +46832,20 @@
   "leafGP": 0,
   "careerGP": 283,
   "teamCount": 2,
+  "iconic": false
+ },
+ {
+  "id": 8483515,
+  "name": "Juraj Slafkovský",
+  "position": "L",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 283,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -46889,20 +46917,6 @@
   "leafGP": 0,
   "careerGP": 282,
   "teamCount": 5,
-  "iconic": false
- },
- {
-  "id": 8483515,
-  "name": "Juraj Slafkovský",
-  "position": "L",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 282,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -47103,6 +47117,20 @@
   "iconic": false
  },
  {
+  "id": 8481601,
+  "name": "Simon Holmstrom",
+  "position": "R",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 280,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 700001001,
   "name": "Yvon Corriveau",
   "position": "L",
@@ -47145,6 +47173,20 @@
   "leafGP": 0,
   "careerGP": 279,
   "teamCount": 5,
+  "iconic": false
+ },
+ {
+  "id": 8479378,
+  "name": "Logan Stanley",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 279,
+  "teamCount": 3,
   "iconic": false
  },
  {
@@ -47210,20 +47252,6 @@
   "iconic": false
  },
  {
-  "id": 8481601,
-  "name": "Simon Holmstrom",
-  "position": "R",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 279,
-  "teamCount": 1,
-  "iconic": false
- },
- {
   "id": 700005566,
   "name": "Ed Ward",
   "position": "R",
@@ -47272,7 +47300,7 @@
  },
  {
   "id": 8479372,
-  "name": "Joshua Mahura",
+  "name": "Josh Mahura",
   "position": "D",
   "decadesActive": [
    "2010s",
@@ -47283,20 +47311,6 @@
   "leafGP": 0,
   "careerGP": 278,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8479378,
-  "name": "Logan Stanley",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 278,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -48596,6 +48610,20 @@
   "iconic": false
  },
  {
+  "id": 8481568,
+  "name": "Alex Vlasic",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 261,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 700003695,
   "name": "Bill Moe",
   "position": "D",
@@ -48671,20 +48699,6 @@
   "leafGP": 0,
   "careerGP": 261,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8481568,
-  "name": "Alex Vlasic",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 260,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -49582,6 +49596,22 @@
   "iconic": false
  },
  {
+  "id": 8478178,
+  "name": "Darren Raddysh",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 2,
+  "careerGP": 251,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700002481,
   "name": "Marshall Johnston",
   "position": "D",
@@ -49794,6 +49824,20 @@
   "iconic": false
  },
  {
+  "id": 8482157,
+  "name": "Will Cuylle",
+  "position": "L",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 250,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 8477240,
   "name": "Carter Rowney",
   "position": "C",
@@ -49824,20 +49868,6 @@
   "leafGP": 32,
   "careerGP": 249,
   "teamCount": 8,
-  "iconic": false
- },
- {
-  "id": 8478178,
-  "name": "Darren Raddysh",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 249,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -49948,17 +49978,17 @@
   "iconic": false
  },
  {
-  "id": 8482157,
-  "name": "Will Cuylle",
-  "position": "L",
+  "id": 8482475,
+  "name": "Egor Chinakhov",
+  "position": "R",
   "decadesActive": [
    "2020s"
   ],
   "everLeaf": false,
   "leafDecades": [],
   "leafGP": 0,
-  "careerGP": 249,
-  "teamCount": 1,
+  "careerGP": 248,
+  "teamCount": 2,
   "iconic": false
  },
  {
@@ -50057,20 +50087,6 @@
   "iconic": false
  },
  {
-  "id": 8482475,
-  "name": "Egor Chinakhov",
-  "position": "R",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 247,
-  "teamCount": 2,
-  "iconic": false
- },
- {
   "id": 700000497,
   "name": "Henry Boucha",
   "position": "C",
@@ -50144,6 +50160,21 @@
   "iconic": false
  },
  {
+  "id": 8479394,
+  "name": "Carter Hart",
+  "position": "G",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 246,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700001679,
   "name": "Dutch Gainor",
   "position": "C",
@@ -50156,6 +50187,20 @@
   "leafGP": 0,
   "careerGP": 246,
   "teamCount": 4,
+  "iconic": false
+ },
+ {
+  "id": 8480280,
+  "name": "Jeremy Swayman",
+  "position": "G",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 246,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -50262,21 +50307,6 @@
   "iconic": false
  },
  {
-  "id": 8479394,
-  "name": "Carter Hart",
-  "position": "G",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 245,
-  "teamCount": 2,
-  "iconic": false
- },
- {
   "id": 700004156,
   "name": "Eric Perrin",
   "position": "C",
@@ -50296,20 +50326,6 @@
   "position": "D",
   "decadesActive": [
    "1980s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 245,
-  "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8480280,
-  "name": "Jeremy Swayman",
-  "position": "G",
-  "decadesActive": [
-   "2020s"
   ],
   "everLeaf": false,
   "leafDecades": [],
@@ -50693,6 +50709,20 @@
   "iconic": false
  },
  {
+  "id": 8482155,
+  "name": "Alex Laferriere",
+  "position": "R",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 241,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 700000360,
   "name": "Brad Berry",
   "position": "D",
@@ -50754,17 +50784,20 @@
   "iconic": false
  },
  {
-  "id": 8482155,
-  "name": "Alex Laferriere",
+  "id": 8479772,
+  "name": "Zack MacEwen",
   "position": "R",
   "decadesActive": [
+   "2010s",
    "2020s"
   ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 240,
-  "teamCount": 1,
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 1,
+  "careerGP": 241,
+  "teamCount": 6,
   "iconic": false
  },
  {
@@ -50840,21 +50873,6 @@
   "leafGP": 15,
   "careerGP": 240,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8479772,
-  "name": "Zack MacEwen",
-  "position": "R",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 240,
-  "teamCount": 5,
   "iconic": false
  },
  {
@@ -51160,6 +51178,20 @@
   "iconic": false
  },
  {
+  "id": 8482079,
+  "name": "Marco Rossi",
+  "position": "C",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 236,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 8479619,
   "name": "Michael Carcone",
   "position": "L",
@@ -51353,15 +51385,17 @@
   "iconic": false
  },
  {
-  "id": 8482079,
-  "name": "Marco Rossi",
-  "position": "C",
+  "id": 8481582,
+  "name": "Nick Robertson",
+  "position": "L",
   "decadesActive": [
    "2020s"
   ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 234,
   "careerGP": 235,
   "teamCount": 2,
   "iconic": false
@@ -51541,22 +51575,6 @@
   "leafGP": 0,
   "careerGP": 234,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8481582,
-  "name": "Nick Robertson",
-  "position": "L",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": true,
-  "leafDecades": [
-   "2020s"
-  ],
-  "leafGP": 234,
-  "careerGP": 234,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -51752,6 +51770,20 @@
   "iconic": false
  },
  {
+  "id": 8481604,
+  "name": "Pavel Dorofeyev",
+  "position": "R",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 232,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 8475832,
   "name": "Tom Kuhnhackl",
   "position": "R",
@@ -51763,6 +51795,20 @@
   "leafGP": 0,
   "careerGP": 232,
   "teamCount": 2,
+  "iconic": false
+ },
+ {
+  "id": 8482964,
+  "name": "Arber Xhekaj",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 231,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -51786,20 +51832,6 @@
   "decadesActive": [
    "1970s",
    "1980s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 231,
-  "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8481604,
-  "name": "Pavel Dorofeyev",
-  "position": "R",
-  "decadesActive": [
-   "2020s"
   ],
   "everLeaf": false,
   "leafDecades": [],
@@ -51867,20 +51899,6 @@
   "leafGP": 0,
   "careerGP": 231,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8482964,
-  "name": "Arber Xhekaj",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 230,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -54045,6 +54063,20 @@
   "iconic": false
  },
  {
+  "id": 8480947,
+  "name": "Kevin Lankinen",
+  "position": "G",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 211,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 8483431,
   "name": "Logan Cooley",
   "position": "C",
@@ -54192,20 +54224,6 @@
   "iconic": false
  },
  {
-  "id": 8480947,
-  "name": "Kevin Lankinen",
-  "position": "G",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 210,
-  "teamCount": 3,
-  "iconic": false
- },
- {
   "id": 700000867,
   "name": "Marc Chorney",
   "position": "D",
@@ -54217,6 +54235,21 @@
   "leafGP": 0,
   "careerGP": 210,
   "teamCount": 2,
+  "iconic": false
+ },
+ {
+  "id": 8478454,
+  "name": "Noah Juulsen",
+  "position": "D",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 210,
+  "teamCount": 5,
   "iconic": false
  },
  {
@@ -54336,21 +54369,6 @@
   "leafGP": 9,
   "careerGP": 209,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8478454,
-  "name": "Noah Juulsen",
-  "position": "D",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 209,
-  "teamCount": 4,
   "iconic": false
  },
  {
@@ -54905,6 +54923,20 @@
   "iconic": false
  },
  {
+  "id": 8481789,
+  "name": "Tye Kartye",
+  "position": "L",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 205,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 8481560,
   "name": "Arthur Kaliyev",
   "position": "R",
@@ -54987,20 +55019,6 @@
   "leafGP": 0,
   "careerGP": 204,
   "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8481789,
-  "name": "Tye Kartye",
-  "position": "L",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 204,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -55806,6 +55824,20 @@
   "iconic": false
  },
  {
+  "id": 8482159,
+  "name": "Tyson Foerster",
+  "position": "R",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 196,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 700005157,
   "name": "Billy Stuart",
   "position": "D",
@@ -55891,20 +55923,6 @@
   "leafGP": 0,
   "careerGP": 195,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8482159,
-  "name": "Tyson Foerster",
-  "position": "R",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 195,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -56290,6 +56308,20 @@
   "iconic": false
  },
  {
+  "id": 8482511,
+  "name": "Mason Lohrei",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 192,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 8482679,
   "name": "Matt Coronato",
   "position": "R",
@@ -56435,20 +56467,6 @@
   "leafGP": 0,
   "careerGP": 191,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8482511,
-  "name": "Mason Lohrei",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 191,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -56733,6 +56751,20 @@
   "iconic": false
  },
  {
+  "id": 8478450,
+  "name": "Parker Wotherspoon",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 189,
+  "teamCount": 4,
+  "iconic": false
+ },
+ {
   "id": 700005274,
   "name": "Paul Terbenche",
   "position": "D",
@@ -56852,20 +56884,6 @@
   "leafGP": 3,
   "careerGP": 188,
   "teamCount": 4,
-  "iconic": false
- },
- {
-  "id": 8478450,
-  "name": "Parker Wotherspoon",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 188,
-  "teamCount": 3,
   "iconic": false
  },
  {
@@ -57048,6 +57066,20 @@
   "iconic": false
  },
  {
+  "id": 8482730,
+  "name": "Brandt Clarke",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 186,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 8480946,
   "name": "Dominik Kahun",
   "position": "C",
@@ -57151,20 +57183,6 @@
   "leafGP": 0,
   "careerGP": 185,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8482730,
-  "name": "Brandt Clarke",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 185,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -57304,6 +57322,20 @@
   "iconic": false
  },
  {
+  "id": 8482702,
+  "name": "Logan Stankoven",
+  "position": "C",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 184,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700001400,
   "name": "Rolf Edberg",
   "position": "C",
@@ -57390,20 +57422,6 @@
   "leafGP": 0,
   "careerGP": 183,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8482702,
-  "name": "Logan Stankoven",
-  "position": "C",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 183,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -57524,6 +57542,20 @@
   "iconic": false
  },
  {
+  "id": 8484258,
+  "name": "Sam Malinski",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 182,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 700000351,
   "name": "Tim Bergland",
   "position": "R",
@@ -57610,20 +57642,6 @@
   "leafGP": 0,
   "careerGP": 181,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8484258,
-  "name": "Sam Malinski",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 181,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -58178,6 +58196,34 @@
   "iconic": false
  },
  {
+  "id": 8482176,
+  "name": "Wyatt Kaiser",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 176,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
+  "id": 8482737,
+  "name": "Zachary Bolduc",
+  "position": "R",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 176,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700001923,
   "name": "Ben Guite",
   "position": "C",
@@ -58262,34 +58308,6 @@
   "leafGP": 0,
   "careerGP": 175,
   "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8482176,
-  "name": "Wyatt Kaiser",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 175,
-  "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8482737,
-  "name": "Zachary Bolduc",
-  "position": "R",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 175,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -58594,6 +58612,20 @@
   "iconic": false
  },
  {
+  "id": 8481593,
+  "name": "Jayden Struble",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 172,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 700000506,
   "name": "Jesse Boulerice",
   "position": "R",
@@ -58719,20 +58751,6 @@
   "leafGP": 0,
   "careerGP": 171,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8481593,
-  "name": "Jayden Struble",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 171,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -58886,6 +58904,23 @@
   "iconic": false
  },
  {
+  "id": 8476932,
+  "name": "Anthony Stolarz",
+  "position": "G",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 61,
+  "careerGP": 169,
+  "teamCount": 5,
+  "iconic": false
+ },
+ {
   "id": 700002135,
   "name": "Chris Herperger",
   "position": "C",
@@ -58962,6 +58997,20 @@
   "iconic": false
  },
  {
+  "id": 8482177,
+  "name": "Marat Khusnutdinov",
+  "position": "C",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 169,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700004128,
   "name": "Mark Pederson",
   "position": "L",
@@ -59002,23 +59051,6 @@
   "leafGP": 0,
   "careerGP": 169,
   "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8476932,
-  "name": "Anthony Stolarz",
-  "position": "G",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": true,
-  "leafDecades": [
-   "2020s"
-  ],
-  "leafGP": 60,
-  "careerGP": 168,
-  "teamCount": 5,
   "iconic": false
  },
  {
@@ -59094,20 +59126,6 @@
   "iconic": false
  },
  {
-  "id": 8482177,
-  "name": "Marat Khusnutdinov",
-  "position": "C",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 168,
-  "teamCount": 2,
-  "iconic": false
- },
- {
   "id": 8474610,
   "name": "Zac Dalpe",
   "position": "C",
@@ -59166,6 +59184,20 @@
   "leafGP": 57,
   "careerGP": 167,
   "teamCount": 3,
+  "iconic": false
+ },
+ {
+  "id": 8483457,
+  "name": "Lane Hutson",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 167,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -59302,20 +59334,6 @@
   "position": "R",
   "decadesActive": [
    "1980s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 166,
-  "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8483457,
-  "name": "Lane Hutson",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
   ],
   "everLeaf": false,
   "leafDecades": [],
@@ -59662,6 +59680,20 @@
   "iconic": false
  },
  {
+  "id": 8481532,
+  "name": "Alex Turcotte",
+  "position": "C",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 163,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 700004784,
   "name": "Brad Selwood",
   "position": "D",
@@ -59703,6 +59735,20 @@
   "leafGP": 0,
   "careerGP": 163,
   "teamCount": 2,
+  "iconic": false
+ },
+ {
+  "id": 8482809,
+  "name": "Jackson Blake",
+  "position": "R",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 163,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -59764,20 +59810,6 @@
   "iconic": false
  },
  {
-  "id": 8481532,
-  "name": "Alex Turcotte",
-  "position": "C",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 162,
-  "teamCount": 1,
-  "iconic": false
- },
- {
   "id": 700002366,
   "name": "Gary Inness",
   "position": "G",
@@ -59793,20 +59825,6 @@
   "iconic": false
  },
  {
-  "id": 8482809,
-  "name": "Jackson Blake",
-  "position": "R",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 162,
-  "teamCount": 1,
-  "iconic": false
- },
- {
   "id": 8476476,
   "name": "Joe Morrow",
   "position": "D",
@@ -59818,6 +59836,20 @@
   "leafGP": 0,
   "careerGP": 162,
   "teamCount": 3,
+  "iconic": false
+ },
+ {
+  "id": 8484387,
+  "name": "Matvei Michkov",
+  "position": "R",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 162,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -59951,20 +59983,6 @@
   "leafGP": 0,
   "careerGP": 161,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8484387,
-  "name": "Matvei Michkov",
-  "position": "R",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 161,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -60144,6 +60162,20 @@
   "iconic": false
  },
  {
+  "id": 8482148,
+  "name": "Hendrix Lapierre",
+  "position": "C",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 159,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700003316,
   "name": "Josef Marha",
   "position": "C",
@@ -60290,6 +60322,20 @@
   "iconic": false
  },
  {
+  "id": 8478435,
+  "name": "Dan Vladar",
+  "position": "G",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 158,
+  "teamCount": 3,
+  "iconic": false
+ },
+ {
   "id": 700000228,
   "name": "Doug Barrie",
   "position": "D",
@@ -60302,20 +60348,6 @@
   "leafGP": 0,
   "careerGP": 158,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8482148,
-  "name": "Hendrix Lapierre",
-  "position": "C",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 158,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -60449,20 +60481,6 @@
   "leafGP": 0,
   "careerGP": 158,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8478435,
-  "name": "Dan Vladar",
-  "position": "G",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 157,
-  "teamCount": 3,
   "iconic": false
  },
  {
@@ -60653,6 +60671,20 @@
   "decadesActive": [
    "1930s",
    "1940s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 156,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
+  "id": 8481527,
+  "name": "Kaedan Korczak",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
   ],
   "everLeaf": false,
   "leafDecades": [],
@@ -60864,20 +60896,6 @@
   "leafGP": 0,
   "careerGP": 155,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8481527,
-  "name": "Kaedan Korczak",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 155,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -61603,6 +61621,34 @@
   "iconic": false
  },
  {
+  "id": 8478854,
+  "name": "Ryan Shea",
+  "position": "D",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 151,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
+  "id": 8481519,
+  "name": "Spencer Knight",
+  "position": "G",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 151,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700000176,
   "name": "Bob Bailey",
   "position": "R",
@@ -61738,34 +61784,6 @@
   "iconic": false
  },
  {
-  "id": 8478854,
-  "name": "Ryan Shea",
-  "position": "D",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 150,
-  "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8481519,
-  "name": "Spencer Knight",
-  "position": "G",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 150,
-  "teamCount": 2,
-  "iconic": false
- },
- {
   "id": 700001074,
   "name": "Troy Crowder",
   "position": "R",
@@ -61837,6 +61855,20 @@
   "leafGP": 0,
   "careerGP": 149,
   "teamCount": 1,
+  "iconic": false
+ },
+ {
+  "id": 8482476,
+  "name": "Emil Heineman",
+  "position": "L",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 149,
+  "teamCount": 2,
   "iconic": false
  },
  {
@@ -61985,20 +62017,6 @@
   "leafGP": 0,
   "careerGP": 148,
   "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8482476,
-  "name": "Emil Heineman",
-  "position": "L",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 148,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -65816,6 +65834,34 @@
   "iconic": false
  },
  {
+  "id": 8482768,
+  "name": "Fedor Svechkov",
+  "position": "C",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 123,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
+  "id": 8483493,
+  "name": "Frank Nazar",
+  "position": "C",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 123,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 8481567,
   "name": "Henry Thrun",
   "position": "D",
@@ -65881,34 +65927,6 @@
   "position": "L",
   "decadesActive": [
    "1970s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 122,
-  "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8482768,
-  "name": "Fedor Svechkov",
-  "position": "C",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 122,
-  "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8483493,
-  "name": "Frank Nazar",
-  "position": "C",
-  "decadesActive": [
-   "2020s"
   ],
   "everLeaf": false,
   "leafDecades": [],
@@ -67787,6 +67805,21 @@
   "iconic": false
  },
  {
+  "id": 8480029,
+  "name": "Alex Formenton",
+  "position": "L",
+  "decadesActive": [
+   "2010s",
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 110,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700002409,
   "name": "Bob Janecyk",
   "position": "G",
@@ -67901,21 +67934,6 @@
   "leafGP": 0,
   "careerGP": 110,
   "teamCount": 5,
-  "iconic": false
- },
- {
-  "id": 8480029,
-  "name": "Alex Formenton",
-  "position": "L",
-  "decadesActive": [
-   "2010s",
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 109,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -68096,6 +68114,22 @@
   "iconic": false
  },
  {
+  "id": 8483489,
+  "name": "Fraser Minten",
+  "position": "C",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": true,
+  "leafDecades": [
+   "2020s"
+  ],
+  "leafGP": 19,
+  "careerGP": 108,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 700002155,
   "name": "Glenn Hicks",
   "position": "L",
@@ -68240,6 +68274,20 @@
   "iconic": false
  },
  {
+  "id": 8481725,
+  "name": "Elmer Soderblom",
+  "position": "L",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 107,
+  "teamCount": 2,
+  "iconic": false
+ },
+ {
   "id": 8482126,
   "name": "Emil Andrae",
   "position": "D",
@@ -68251,22 +68299,6 @@
   "leafGP": 0,
   "careerGP": 107,
   "teamCount": 1,
-  "iconic": false
- },
- {
-  "id": 8483489,
-  "name": "Fraser Minten",
-  "position": "C",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": true,
-  "leafDecades": [
-   "2020s"
-  ],
-  "leafGP": 19,
-  "careerGP": 107,
-  "teamCount": 2,
   "iconic": false
  },
  {
@@ -68310,6 +68342,20 @@
   "leafGP": 0,
   "careerGP": 107,
   "teamCount": 3,
+  "iconic": false
+ },
+ {
+  "id": 8481024,
+  "name": "Linus Karlsson",
+  "position": "C",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 107,
+  "teamCount": 1,
   "iconic": false
  },
  {
@@ -68477,20 +68523,6 @@
   "iconic": false
  },
  {
-  "id": 8481725,
-  "name": "Elmer Soderblom",
-  "position": "L",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 106,
-  "teamCount": 2,
-  "iconic": false
- },
- {
   "id": 700003791,
   "name": "Harry Mummery",
   "position": "D",
@@ -68609,20 +68641,6 @@
   "leafGP": 0,
   "careerGP": 106,
   "teamCount": 3,
-  "iconic": false
- },
- {
-  "id": 8481024,
-  "name": "Linus Karlsson",
-  "position": "C",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 106,
-  "teamCount": 1,
   "iconic": false
  },
  {
@@ -69057,6 +69075,20 @@
   "iconic": false
  },
  {
+  "id": 8482726,
+  "name": "Samuel Helenius",
+  "position": "C",
+  "decadesActive": [
+   "2020s"
+  ],
+  "everLeaf": false,
+  "leafDecades": [],
+  "leafGP": 0,
+  "careerGP": 104,
+  "teamCount": 1,
+  "iconic": false
+ },
+ {
   "id": 700005005,
   "name": "Ted Snell",
   "position": "R",
@@ -69223,20 +69255,6 @@
   "leafGP": 49,
   "careerGP": 103,
   "teamCount": 2,
-  "iconic": false
- },
- {
-  "id": 8482726,
-  "name": "Samuel Helenius",
-  "position": "C",
-  "decadesActive": [
-   "2020s"
-  ],
-  "everLeaf": false,
-  "leafDecades": [],
-  "leafGP": 0,
-  "careerGP": 103,
-  "teamCount": 1,
   "iconic": false
  },
  {
